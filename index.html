@@ -386,6 +386,7 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
 .op-tag{position:absolute;left:-4%;bottom:10%;background:#000;color:var(--yellow);padding:8px 12px;font-size:12px;transform:rotate(-3deg);z-index:2}
 .pbox .opp-phones{height:640px}
 @media(max-width:900px){.opp-g{grid-template-columns:1fr}.opp-cols{grid-template-columns:1fr}.opp-phones{height:480px;max-width:420px}}
+.lb-o{color:var(--yellow);font-size:11px;margin-top:6px;text-decoration:none;letter-spacing:.08em}.lb-o:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -693,7 +694,7 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
     </article><article class="idea-row rv" id="idea-the-stand-in">
       <div class="idea-head"><span class="idea-n">08</span><h3>The Stand-In</h3><p class="idea-k">The fan fronts the press as the player.</p></div>
       <div class="idea-body"><p>We set up a faux post-match press conference: lectern, mic, sponsor wall. The No.1 Fan steps in for the player and takes the questions as them, with their voice, their habits and their favourite clichés. “Look, we just take it one week at a time.”</p><p>It shows how well the fan knows the player without the player saying a word. We can cut to the player watching it back, or have the fan take a “big call” as the player, from the coach or a sponsor, and keep the act going.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><button type="button" class="ref ref-cl" data-lb="assets/clips/interviews-1.mp4" data-lb-type="video" data-lb-title="Interview format, short cut" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/interviews-1.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Interview format, short cut</span></span></button><button type="button" class="ref ref-cl" data-lb="assets/clips/interviews-2.mp4" data-lb-type="video" data-lb-title="Interview format, two-hander" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/interviews-2.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Interview format, two-hander</span></span></button><button type="button" class="ref ref-cl" data-lb="assets/clips/mentor-mentee-ad-gab.mp4" data-lb-type="video" data-lb-title="The Ad Gab: mic and lectern set-up" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/mentor-mentee-ad-gab.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>The Ad Gab: mic and lectern set-up</span></span></button><a class="ref ref-tt" href="https://www.tiktok.com/@torontofc/video/7496946917591600390" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7496946917591600390?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@torontofc players doing impressions of each other" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@torontofc players doing impressions of each other</span></span></a></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><button type="button" class="ref ref-cl" data-lb="assets/clips/interviews-1.mp4" data-lb-type="video" data-lb-title="Interview format, short cut" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/interviews-1.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Interview format, short cut</span></span></button><button type="button" class="ref ref-cl" data-lb="assets/clips/interviews-2.mp4" data-lb-type="video" data-lb-title="Interview format, two-hander" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/interviews-2.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Interview format, two-hander</span></span></button><button type="button" class="ref ref-cl" data-lb="assets/clips/mentor-mentee-ad-gab.mp4" data-lb-type="video" data-lb-title="The Ad Gab: mic and lectern set-up" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/mentor-mentee-ad-gab.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>The Ad Gab: mic and lectern set-up</span></span></button></div>
     </article><article class="idea-row rv" id="idea-ask-the-no1-fan">
       <div class="idea-head"><span class="idea-n">09</span><h3>Ask the No.1 Fan</h3><p class="idea-k">Youi’s audience asks. The fan answers.</p></div>
       <div class="idea-body"><p>We gather questions about the player from Youi’s audience in comments and DMs, then pre-load them for the No.1 Fan. The fan reads each one out and answers on camera: “What’s he like at Christmas?” “Who cries more after a loss?”</p><p>It needs no time from the player. Each answer posts as a reply to the comment that asked it, so the series keeps feeding itself.</p></div>
@@ -741,7 +742,7 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
 /* Fill clip players: set data-video="assets/clips/x.mp4" or data-tiktok="<video id>" on a .clip */
 document.querySelectorAll('.clip').forEach(function(f){
   var v=f.getAttribute('data-video'),t=f.getAttribute('data-tiktok');
-  if(v){var el=document.createElement('video');el.src=v;el.controls=true;el.playsInline=true;el.preload='none';el.loop=true;var po=f.getAttribute('data-poster');if(po)el.poster=po;f.appendChild(el);f.classList.add('has-media');var cap=f.querySelector('.clip-ph');if(cap){var c=document.createElement('figcaption');c.innerHTML=cap.querySelector('b').outerHTML+cap.querySelector('small').outerHTML;f.appendChild(c);}}
+  if(v){var el=document.createElement('video');el.src=v;el.controls=true;el.playsInline=true;el.preload='none';el.loop=true;var po=f.getAttribute('data-poster');if(po)el.poster=po;f.appendChild(el);f.classList.add('has-media');var cap=f.querySelector('.clip-ph');if(cap){var c=document.createElement('figcaption');var cb=cap.querySelector('b'),cs=cap.querySelector('small');c.innerHTML=(cb?cb.outerHTML:'')+(cs?cs.outerHTML:'');f.appendChild(c);}}
   else if(t){var fr=document.createElement('iframe');fr.src='https://www.tiktok.com/embed/v2/'+t;fr.allow='autoplay; encrypted-media; fullscreen';fr.loading='lazy';f.appendChild(fr);f.classList.add('has-media');}
 });
 document.addEventListener('play',function(e){document.querySelectorAll('video').forEach(function(v){if(v!==e.target)v.pause()})},true);
@@ -821,7 +822,7 @@ document.addEventListener('play',function(e){document.querySelectorAll('video').
   <button type="button" class="lb-nav lb-p" id="lbp" aria-label="Previous video">‹</button>
   <button type="button" class="lb-nav lb-n" id="lbn" aria-label="Next video">›</button>
   <div class="lb-media" id="lbm"></div>
-  <div class="lb-cap"><b id="lbt"></b><small id="lbs"></small></div>
+  <div class="lb-cap"><b id="lbt"></b><small id="lbs"></small><a id="lbo" class="lb-o mono" href="#" target="_blank" rel="noopener">Not loading? Open it on TikTok ↗</a></div>
   <span class="lb-hint mono">Esc to close · ← → for more</span>
 </div>
 <script>
@@ -844,7 +845,7 @@ document.addEventListener('play',function(e){document.querySelectorAll('video').
     if(ty==='video'){var v=document.createElement('video');v.src=src;v.controls=true;v.autoplay=true;v.playsInline=true;
       v.addEventListener('loadedmetadata',function(){if(v.videoWidth>v.videoHeight)v.classList.add('land');});m.appendChild(v);v.play().catch(function(){});}
     else{var f=document.createElement('iframe');f.src=src;f.className=ty;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;m.appendChild(f);}
-    t.textContent=el.getAttribute('data-lb-title')||'';sb.textContent=el.getAttribute('data-lb-sub')||'';
+    t.textContent=el.getAttribute('data-lb-title')||'';var lo=document.getElementById('lbo'),hr=el.getAttribute('href');if(hr&&ty!=='video'){lo.href=hr;lo.textContent='Not loading? Open it on '+(ty==='yt'?'YouTube':'TikTok')+' ↗';lo.style.display='';}else{lo.style.display='none';}sb.textContent=el.getAttribute('data-lb-sub')||'';
     var multi=group.length>1;document.getElementById('lbp').style.display=multi?'':'none';document.getElementById('lbn').style.display=multi?'':'none';
   }
   function open(el){
