@@ -282,6 +282,12 @@ body.presenting .pprog{display:block}
 
 
 /* CLIP SLIDES */
+.clip{display:flex;flex-direction:column}
+.clip.has-media{aspect-ratio:auto;background:transparent!important;border:0!important;border-radius:0;overflow:visible;gap:8px}
+.clip.has-media video{position:static;aspect-ratio:9/16;border-radius:16px;width:100%;height:auto;background:#000}
+.clip figcaption{display:flex;flex-direction:column;gap:2px}
+.clip figcaption b{font-family:var(--font-display);font-weight:600;text-transform:uppercase;font-size:clamp(17px,1.4vw,22px);line-height:.95}
+.clip figcaption small{font-size:12px;opacity:.65}
 .clip-g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:center}
 .clip-k{display:inline-block;border:1.5px solid currentColor;padding:6px 10px;margin-bottom:18px}
 .clip-src{margin-top:26px;opacity:.55}
@@ -321,8 +327,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <a href="#top"><img class="logo" src="assets/bcm-logo.png" alt="BCM Group"></a>
     <div class="nav-links">
             <a href="#today" class="keep">The brief</a>
-      <a href="#insight">Insights</a>
-      <a href="#ideas" class="keep">Ideas</a>
+      <a href="#insight">What we learned</a>
+      <a href="#ideas" class="keep">The ideas</a>
       <a href="#rollout">Rollout</a>
       <a href="#measure">Measurement</a>
       <button type="button" class="present-btn" id="presentbtn">Present</button>
@@ -351,10 +357,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- 00 UPFRONT: the series today -->
 <section id="today" class="today">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>No.1 Fan today</span></div>
+    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>No.1 Fan, seasons 1–3</span></div>
     <div class="two">
-      <h2 class="h rv"><span>Mums, mates and partners.</span><span>Totems, tries and</span><span><mark class="yl">a new jumper.</mark></span></h2>
-      <div class="body rv"><p>No.1 Fan already puts the people closest to the players in front of the camera. The question for 2027 isn’t whether the idea works. It’s how it shows up on TikTok.</p></div>
+      <h2 class="h rv"><span>No.1 Fan today.</span></h2>
+      <div></div>
     </div>
     <div class="reel">
       <figure class="rv"><img src="assets/stills/fan-01.jpg" alt="No.1 Fan title card with a player's No.1 Fan" loading="lazy"></figure>
@@ -373,18 +379,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>Caley</span></div>
     <div class="two">
-      <div>
-        <h2 class="h rv"><span class="k">Made By Fans · No.1 Fan</span><span>Footy, through the eyes of the people who love the players most.</span></h2>
-      </div>
+      <h2 class="h rv"><span>Recap of the brief.</span></h2>
       <div class="body rv">
         <p>No.1 Fan is one of Youi’s key football content series, sitting within its broader Made By Fans sports partnership platform.</p>
-        <p>With three successful years under its belt, the series has taken a different approach to traditional sports content: putting the fans, and their relationships with the players, front and centre.</p>
-        <p>Through the eyes of a player’s No.1 Fan, whether that’s a family member, partner or mate, viewers get to see a more personal, unexpected side of some of our favourite players.</p>
-        <dl class="series" style="margin-top:14px">
-          <div><dt class="mono">Platform</dt><dd>Made By Fans</dd></div>
-          <div><dt class="mono">Series</dt><dd>No.1 Fan · 3 seasons</dd></div>
-          <div><dt class="mono">The lens</dt><dd>Family. Partners. Mates.</dd></div>
-        </dl>
+        <p>With three successful years under its belt, the series has taken a different approach to traditional sports content: putting the fans, and their relationships with the players, front and centre. Through the eyes of a player’s No.1 Fan, whether that’s a family member, partner or mate, viewers get to see a more personal, unexpected side of some of our favourite players.</p>
       </div>
     </div>
   </div>
@@ -393,14 +391,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- 01 RECAP: results -->
 <section id="results" class="dark">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>Season 3 results</span></div>
-    <h2 class="h rv"><span>An approach that keeps building momentum.</span></h2>
-    <div class="body rv"><p>Content results have grown significantly year on year across YouTube, Instagram and Facebook, with Season 3 delivering the strongest results yet.</p></div>
+    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>Caley</span></div>
+    <h2 class="h rv"><span>Season 3 results.</span></h2>
+    <div class="body rv"><p>It’s an approach that’s continued to build momentum, with content results growing significantly year on year across YouTube, Instagram and Facebook, and season 3 delivering the strongest results yet.</p></div>
     <div class="stats">
-      <div class="stat rv"><b>30M</b><p>Overall views across the 2026 season.</p></div>
+      <div class="stat rv"><b>30M</b><p>overall views across the 2026 season.</p></div>
       <div class="stat rv"><b>300–400K</b><p>YouTube views, the strongest result to date.</p></div>
-      <div class="stat rv"><b>3x</b><p>Growth from Season 2 to Season 3.</p></div>
-      <div class="stat rv"><b>Smart TV</b><p>Emerging as the strongest viewing channel, alongside increased positive engagement and brand tagging.</p></div>
+      <div class="stat rv"><b>3x</b><p>growth from Season 2 to Season 3.</p></div>
+      <div class="stat rv"><b>Smart TV</b><p>emerging as the strongest viewing channel, alongside increased positive engagement and brand tagging.</p></div>
     </div>
   </div>
 </section>
@@ -408,9 +406,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- 01 RECAP: outlier -->
 <section id="outlier" class="panel">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>The outlier</span></div>
-    <h2 class="h rv"><span>TikTok is the only outlier in the mix.</span></h2>
-    <p class="sub rv" style="margin-top:22px">Not seeing the same success while reliant on clipped long-form content.</p>
+    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>Caley</span></div>
+    <h2 class="h rv"><span>TikTok is the outlier.</span></h2>
+    <div class="body rv"><p>TikTok is the only outlier in the mix, not seeing the same success while reliant on clipped long-form content.</p></div>
     <div class="plats">
       <div class="plat rv"><span class="mono">YouTube</span><strong>Growing ↑</strong></div>
       <div class="plat rv"><span class="mono">Instagram</span><strong>Growing ↑</strong></div>
@@ -423,21 +421,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- 01 RECAP: opportunity -->
 <section id="opportunity" class="yellow">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>Our opportunity for 2027</span></div>
-    <h2 class="big rv">Build on what’s already working, with a TikTok-first approach.</h2>
+    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>Caley</span></div>
+    <h2 class="big rv">Our opportunity for 2027.</h2>
     <div class="body rv">
       <p>Build on what’s already working for this highly successful approach, by taking a more deliberate, platform-specific approach for TikTok.</p>
       <p>Rather than simply repurposing moments from the long-form content, we need to explore a TikTok-first treatment that brings the spirit of No.1 Fan and Made By Fans to life in a way that feels more considered, and personal to the unique trends and tropes of TikTok, and the way audiences use and engage with the platform.</p>
+      <p>The aim is to create a complementary content stream that runs alongside the existing content on Instagram, YouTube and Facebook, giving Youi a new way to connect with footy fans, reach new audiences and learn what works on TikTok.</p>
     </div>
-    <div class="callout rv"><p>A complementary content stream that runs alongside Instagram, YouTube and Facebook, giving Youi a new way to connect with footy fans, reach new audiences and learn what works on TikTok.</p></div>
   </div>
 </section>
 
 <!-- 01 RECAP: pillars -->
 <section id="pillars" class="dark">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>What we need to do</span></div>
-    <h2 class="h rv"><span>Three jobs for</span><span class="hl">2027.</span></h2>
+    <div class="label mono rv"><span class="tag">01 · Recap of the brief</span><span>Caley</span></div>
+    <h2 class="h rv"><span>We need to:</span></h2>
     <div class="pillars">
       <article class="pillar rv">
         <span class="n">01</span>
@@ -447,12 +445,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <article class="pillar rv">
         <span class="n">02</span>
         <h3>Keep the fans at the centre</h3>
-        <p>Find fresh ways to capture the personalities, reactions and relationships that make No.1 Fan different from traditional sports content.</p>
+        <p>Find fresh ways to capture the personalities, reactions and relationships that make No. 1 Fan different from traditional sports content.</p>
       </article>
       <article class="pillar rv">
         <span class="n">03</span>
         <h3>Test, learn and optimise</h3>
-        <p>Introduce new content treatments alongside the existing clipping approach, using performance and search insights to understand what resonates and inform future season success.</p>
+        <p>Introduce new content treatments alongside the existing clipping approach, using performance and search insights to understand what resonates – to inform future season success.</p>
       </article>
     </div>
   </div>
@@ -461,9 +459,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- 02 INSIGHT (from Natalia's No.1 Fan Cam deck) -->
 <section id="insight" class="dark">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">02 · Insights</span><span>Why clipping underperformed</span></div>
-    <h2 class="h rv"><span>YouTube won on the thumbnail.</span><span class="hl">TikTok has no thumbnail.</span></h2>
-    <p class="sub rv" style="margin-top:22px">Frame one is the thumbnail, and the viewer decides in about a second.</p>
+    <div class="label mono rv"><span class="tag">02 · What we learned</span><span>From Natalia’s work</span></div>
+    <h2 class="h rv"><span>Why clipped content</span><span class="hl">underperforms on TikTok.</span></h2>
+    <p class="sub rv" style="margin-top:22px">YouTube won on the thumbnail. TikTok has no thumbnail: frame one is the thumbnail, and the viewer decides in about a second.</p>
     <div class="why">
       <article class="why-c rv"><span class="n">01</span><h3>The hook is in the wrong place</h3><p>Long-form builds to its best moment. A clip of it starts wherever the edit lands, not where the scroll stops.</p></article>
       <article class="why-c rv"><span class="n">02</span><h3>The pace is wrong</h3><p>Long-form breathes. TikTok rewards a new beat every 2–3 seconds, and a polished edit reads as an ad.</p></article>
@@ -473,10 +471,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="rewards">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">02 · Insights</span><span>What TikTok rewards</span></div>
+    <div class="label mono rv"><span class="tag">02 · What we learned</span><span>From Natalia’s work</span></div>
     <div class="two">
       <div>
-        <h2 class="h rv"><span>What TikTok rewards.</span></h2>
+        <h2 class="h rv"><span>What works on TikTok.</span></h2>
         <div class="body rv" style="margin-top:28px"><p>We looked at 17 of Natalia’s TikToks across Anchor × Auckland FC, Samsung NZ and McDonald’s. None is NRL, AFL or insurance, so we read them for format and tone, not category.</p><p><a class="deck-link mono" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener">See Natalia’s work ↗</a></p></div>
       </div>
       <dl class="series rv">
@@ -485,7 +483,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div><dt class="mono">Text hooks do the work</dt><dd>11 of 17 open on a caption: “POV:”, “Me when…”</dd><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>POV: skill + product, one take</b><small>McDonald’s × Globetrotters</small></a><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>Binge-watching “flow state”</b><small>Samsung NZ</small></a></span></div>
       </dl>
     </div>
-    <h3 class="mini-h rv">So a TikTok-first No.1 Fan needs to:</h3>
+    <h3 class="mini-h rv">What this means for No.1 Fan:</h3>
     <div class="ph-grid principles">
       <div class="pr-card rv"><h3>Look like TikTok</h3><p>Handheld, vertical, talking to camera. Clipped long-form looks like an ad on arrival.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>“My first real football hero”</b><small>McDonald’s × The Unused Subs</small></a></span></div>
       <div class="pr-card rv"><h3>Tell a new story, not a shorter one</h3><p>YouTube is the fan talking about the player. TikTok is the fan with the player, live.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>Fans and family are the story</b><small>Anchor × Auckland FC</small></a></span></div>
@@ -499,13 +497,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="clip-g">
       <div>
-        <div class="label mono rv"><span class="tag">02 · Insights</span><span>Insight</span></div>
-        <p class="mono clip-k rv">Lo-fi is the norm</p>
-        <h2 class="h rv"><span>Handheld beats polished.</span></h2>
+        <div class="label mono rv"><span class="tag">02 · What we learned</span><span>From Natalia’s work</span></div>
+        <h2 class="h rv"><span>Lo-fi works best.</span></h2>
         <div class="body rv"><p>On TikTok, a polished edit reads as an ad. Natalia’s best performers look like they were shot by a mate on a phone.</p></div>
-        <p class="mono clip-src rv">Natalia’s work</p>
+        <p class="mono clip-src rv">Clips: Natalia’s work · tap to play</p>
       </div>
-      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“That one friend who…”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Unpacking the gift bag</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Posing products like a fish</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
+      <div class="clips n3"><figure class="clip rv" data-video="assets/clips/ref-3.mp4" data-poster="assets/clips/ref-3.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“That one friend who…”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-8.mp4" data-poster="assets/clips/ref-8.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Unpacking the gift bag</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-12.mp4" data-poster="assets/clips/ref-12.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Posing products like a fish</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
     </div>
   </div>
 </section>
@@ -514,13 +511,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="clip-g">
       <div>
-        <div class="label mono rv"><span class="tag">02 · Insights</span><span>Insight</span></div>
-        <p class="mono clip-k rv">Short wins</p>
-        <h2 class="h rv"><span>Around 13 seconds.</span></h2>
+        <div class="label mono rv"><span class="tag">02 · What we learned</span><span>From Natalia’s work</span></div>
+        <h2 class="h rv"><span>Short works best.</span></h2>
         <div class="body rv"><p>One idea, one beat, out. The references average ~13 seconds, so every No.1 Fan TikTok is built for one payoff.</p></div>
-        <p class="mono clip-src rv">Natalia’s work</p>
+        <p class="mono clip-src rv">Clips: Natalia’s work · tap to play</p>
       </div>
-      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>1 Eat · 2 Sleep · 3 Dunk</b><small>McDonald’s × Globetrotters</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“Describe yourself in 9 words”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“When do you drink milk?”</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
+      <div class="clips n3"><figure class="clip rv" data-video="assets/clips/ref-17.mp4" data-poster="assets/clips/ref-17.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>1 Eat · 2 Sleep · 3 Dunk</b><small>McDonald’s × Globetrotters</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-11.mp4" data-poster="assets/clips/ref-11.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“Describe yourself in 9 words”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-10.mp4" data-poster="assets/clips/ref-10.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“When do you drink milk?”</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
     </div>
   </div>
 </section>
@@ -529,13 +525,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="clip-g">
       <div>
-        <div class="label mono rv"><span class="tag">02 · Insights</span><span>Insight</span></div>
-        <p class="mono clip-k rv">Text hooks do the work</p>
-        <h2 class="h rv"><span>Frame one says why to stay.</span></h2>
+        <div class="label mono rv"><span class="tag">02 · What we learned</span><span>From Natalia’s work</span></div>
+        <h2 class="h rv"><span>Text hooks work best.</span></h2>
         <div class="body rv"><p>11 of 17 open on an on-screen caption, like “POV:” or “Me when…”, so the viewer knows the joke before the first word is spoken.</p></div>
-        <p class="mono clip-src rv">Natalia’s work</p>
+        <p class="mono clip-src rv">Clips: Natalia’s work · tap to play</p>
       </div>
-      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>POV: skill + product, one take</b><small>McDonald’s × Globetrotters</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Binge-watching “flow state”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“My standards are too high”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
+      <div class="clips n3"><figure class="clip rv" data-video="assets/clips/ref-4.mp4" data-poster="assets/clips/ref-4.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>POV: skill + product, one take</b><small>McDonald’s × Globetrotters</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-15.mp4" data-poster="assets/clips/ref-15.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Binge-watching “flow state”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-16.mp4" data-poster="assets/clips/ref-16.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“My standards are too high”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
     </div>
   </div>
 </section>
@@ -544,13 +539,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="clip-g">
       <div>
-        <div class="label mono rv"><span class="tag">02 · Insights</span><span>So No.1 Fan needs to</span></div>
-        <p class="mono clip-k rv">Look like TikTok</p>
-        <h2 class="h rv"><span>Handheld, vertical, to camera.</span></h2>
+        <div class="label mono rv"><span class="tag">02 · What we learned</span><span>What this means for No.1 Fan</span></div>
+        <h2 class="h rv"><span>No.1 Fan needs to look like TikTok.</span></h2>
         <div class="body rv"><p>Clipped long-form looks like an ad on arrival. Native talking-to-camera feels like a friend’s post.</p></div>
-        <p class="mono clip-src rv">Natalia’s work</p>
+        <p class="mono clip-src rv">Clips: Natalia’s work · tap to play</p>
       </div>
-      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“My first real football hero”</b><small>McDonald’s × The Unused Subs</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“What was your shirt of choice?”</b><small>McDonald’s × The Unused Subs</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“I can’t believe she kicked that”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
+      <div class="clips n3"><figure class="clip rv" data-video="assets/clips/ref-5.mp4" data-poster="assets/clips/ref-5.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“My first real football hero”</b><small>McDonald’s × The Unused Subs</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-18.mp4" data-poster="assets/clips/ref-18.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“What was your shirt of choice?”</b><small>McDonald’s × The Unused Subs</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-14.mp4" data-poster="assets/clips/ref-14.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“I can’t believe she kicked that”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
     </div>
   </div>
 </section>
@@ -559,13 +553,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="clip-g">
       <div>
-        <div class="label mono rv"><span class="tag">02 · Insights</span><span>So No.1 Fan needs to</span></div>
-        <p class="mono clip-k rv">Tell a new story</p>
-        <h2 class="h rv"><span>Not a shorter one.</span></h2>
+        <div class="label mono rv"><span class="tag">02 · What we learned</span><span>What this means for No.1 Fan</span></div>
+        <h2 class="h rv"><span>No.1 Fan needs to tell a new story.</span></h2>
         <div class="body rv"><p>YouTube is the fan talking about the player. TikTok is the fan with the player, live, in the moment.</p></div>
-        <p class="mono clip-src rv">Natalia’s work</p>
+        <p class="mono clip-src rv">Clips: Natalia’s work · tap to play</p>
       </div>
-      <div class="clips n2"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Fans and family are the story</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Teammate whiteboard quiz</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
+      <div class="clips n2"><figure class="clip rv" data-video="assets/clips/ref-1.mp4" data-poster="assets/clips/ref-1.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Fans and family are the story</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-2.mp4" data-poster="assets/clips/ref-2.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Teammate whiteboard quiz</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
     </div>
   </div>
 </section>
@@ -574,13 +567,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="clip-g">
       <div>
-        <div class="label mono rv"><span class="tag">02 · Insights</span><span>So No.1 Fan needs to</span></div>
-        <p class="mono clip-k rv">Work for non-fans</p>
-        <h2 class="h rv"><span>No footy knowledge required.</span></h2>
+        <div class="label mono rv"><span class="tag">02 · What we learned</span><span>What this means for No.1 Fan</span></div>
+        <h2 class="h rv"><span>No.1 Fan needs to work for non-fans.</span></h2>
         <div class="body rv"><p>Families teasing each other is universal, and that’s where sport on TikTok is growing.</p></div>
-        <p class="mono clip-src rv">Natalia’s work</p>
+        <p class="mono clip-src rv">Clips: Natalia’s work · tap to play</p>
       </div>
-      <div class="clips n2"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Don’t Spill the Milk challenge</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“Breakfast of Champions”</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
+      <div class="clips n2"><figure class="clip rv" data-video="assets/clips/ref-6.mp4" data-poster="assets/clips/ref-6.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Don’t Spill the Milk challenge</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="assets/clips/ref-9.mp4" data-poster="assets/clips/ref-9.jpg" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“Breakfast of Champions”</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
     </div>
   </div>
 </section>
@@ -588,8 +580,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- 02 INSIGHTS: Natalia's work -->
 <section id="creds" class="dark">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">02 · Insights</span><span>Proven in Natalia’s TikTok work</span></div>
-    <h2 class="h rv"><span>We’ve already made sport</span><span class="hl">work on TikTok.</span></h2>
+    <div class="label mono rv"><span class="tag">02 · What we learned</span><span>Credentials</span></div>
+    <h2 class="h rv"><span>Natalia’s TikTok work.</span></h2>
     <div class="body rv"><p>These insights come from Natalia’s own TikTok-first work across football, tech and quick service: lo-fi, short, fan-led and opening on a text hook. The same principles shape No.1 Fan on TikTok.</p></div>
     <div class="creds"><article class="cr rv"><span class="mono cr-k">Football club partnership</span><h3>Anchor × Auckland FC</h3><span class="cr-n">7 TikToks</span><ul><li>Fans and family are the story</li><li>Teammate whiteboard quiz</li><li>Don’t Spill the Milk challenge</li><li>Podcast audio over match day</li><li>Unpacking the gift bag</li><li>“Breakfast of Champions”</li><li>“When do you drink milk?”</li></ul></article><article class="cr rv"><span class="mono cr-k">Product in everyday life</span><h3>Samsung NZ</h3><span class="cr-n">6 TikToks</span><ul><li>“That one friend who…”</li><li>“Describe yourself in 9 words”</li><li>Posing products like a fish</li><li>“I can’t believe she kicked that”</li><li>Binge-watching “flow state”</li><li>“My standards are too high”</li></ul></article><article class="cr rv"><span class="mono cr-k">Sport talent + product</span><h3>McDonald’s × Globetrotters</h3><span class="cr-n">2 TikToks</span><ul><li>POV: skill + product, one take</li><li>1 Eat · 2 Sleep · 3 Dunk</li></ul></article><article class="cr rv"><span class="mono cr-k">Football podcast partnership</span><h3>McDonald’s × The Unused Subs</h3><span class="cr-n">2 TikToks</span><ul><li>“My first real football hero”</li><li>“What was your shirt of choice?”</li></ul></article></div>
     <div class="cr-stats">
@@ -603,7 +595,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <!-- 03 SEVEN TIKTOK IDEAS -->
 <section id="ideas" class="dark ideas-intro">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">03 · TikTok ideas</span><span>Youi No.1 Fan</span></div>
+    <div class="label mono rv"><span class="tag">03 · The ideas</span></div>
     <h2 class="big rv" style="color:#fff">Seven <span style="color:var(--yellow)">TikTok ideas.</span></h2>
     <div class="ix rv" role="navigation" aria-label="Ideas index"><a href="#idea-fan-cam" class="ix-chip"><b>01</b><span>Fan Cam</span></a><a href="#idea-fan-bot" class="ix-chip"><b>02</b><span>Fan Bot</span></a><a href="#idea-offcuts" class="ix-chip"><b>03</b><span>Offcuts</span></a><a href="#idea-one-word-challenge" class="ix-chip"><b>04</b><span>One Word Challenge</span></a><a href="#idea-inner-thoughts" class="ix-chip ph-chip"><b>05</b><span>Inner Thoughts</span></a><a href="#idea-fan-voiceover" class="ix-chip"><b>06</b><span>Fan Voiceover</span></a><a href="#idea-auto-tune-offcuts" class="ix-chip"><b>07</b><span>Auto-Tune Offcuts</span></a></div>
   </div>
@@ -641,8 +633,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@morganjay/video/7406332350528884011" target="_blank" rel="noopener"><i class="mono">TikTok</i><span>@morganjay auto-tune reference</span><em aria-hidden="true">↗</em></a></div>
     </article>
   <div class="hooks" id="hooks">
-      <div class="label mono rv"><span class="tag">Hook toolkit</span><span>Opening techniques for frame one</span></div>
-      <h2 class="h rv"><span>Every idea opens on a hook.</span></h2>
+      <div class="label mono rv"><span class="tag">03 · The ideas</span><span>Hooks</span></div>
+      <h2 class="h rv"><span>Ten ways to open a TikTok.</span></h2>
       <div class="body rv"><p>A shared kit of opening techniques we can pull from across all seven ideas, so the first second does the work the thumbnail used to.</p></div>
       <ol class="hook-list"><li class="rv"><b>01</b>“3D black bar” effect</li><li class="rv"><b>02</b>Item pull</li><li class="rv"><b>03</b>Close-up / fish-eye</li><li class="rv"><b>04</b>Fly on the wall</li><li class="rv"><b>05</b>POV</li><li class="rv"><b>06</b>Walk / jump in</li><li class="rv"><b>07</b>Super slow-mo</li><li class="rv"><b>08</b>Collage</li><li class="rv"><b>09</b>POV dolly</li><li class="rv"><b>10</b>POV angles</li></ol>
     </div>
@@ -653,7 +645,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="label mono rv"><span class="tag">04 · Rollout</span></div>
     <div class="ph-note mono rv">Placeholder · content to come</div>
-    <h2 class="h rv"><span>Rolling it out across the 2027 season.</span></h2>
+    <h2 class="h rv"><span>Rollout.</span></h2>
     <div class="timeline rv">
       <div><span class="mono">Pre-season</span><p>Placeholder</p></div>
       <div><span class="mono">Round 1</span><p>Placeholder</p></div>
@@ -665,8 +657,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="measure" class="panel">
   <div class="wrap">
-    <div class="label mono rv"><span class="tag">05 · Test, learn, optimise</span><span>Search playbook</span></div>
-    <h2 class="h rv"><span>Written to be found.</span></h2>
+    <div class="label mono rv"><span class="tag">05 · How we’ll measure it</span><span>Test, learn and optimise</span></div>
+    <h2 class="h rv"><span>How we’ll measure it.</span></h2>
+    <h3 class="mini-h rv" style="margin-top:28px">Search playbook</h3>
     <div class="body rv"><p>TikTok reads three layers: the caption, the on-screen text and the words spoken. Most brands write one. We write all three.</p></div>
     <div class="search">
       <article class="sp rv"><span class="n">01</span><h3>Say the name</h3><p>The fan says the player’s full name and club in the first three seconds.</p></article>
@@ -711,9 +704,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* Fill clip players: set data-video="assets/clips/x.mp4" or data-tiktok="<video id>" on a .clip */
 document.querySelectorAll('.clip').forEach(function(f){
   var v=f.getAttribute('data-video'),t=f.getAttribute('data-tiktok');
-  if(v){var el=document.createElement('video');el.src=v;el.controls=true;el.playsInline=true;el.preload='metadata';el.loop=true;f.appendChild(el);f.classList.add('has-media');}
+  if(v){var el=document.createElement('video');el.src=v;el.controls=true;el.playsInline=true;el.preload='none';el.loop=true;var po=f.getAttribute('data-poster');if(po)el.poster=po;f.appendChild(el);f.classList.add('has-media');var cap=f.querySelector('.clip-ph');if(cap){var c=document.createElement('figcaption');c.innerHTML=cap.querySelector('b').outerHTML+cap.querySelector('small').outerHTML;f.appendChild(c);}}
   else if(t){var fr=document.createElement('iframe');fr.src='https://www.tiktok.com/embed/v2/'+t;fr.allow='autoplay; encrypted-media; fullscreen';fr.loading='lazy';f.appendChild(fr);f.classList.add('has-media');}
 });
+document.addEventListener('play',function(e){document.querySelectorAll('video').forEach(function(v){if(v!==e.target)v.pause()})},true);
 </script>
 <div class="pstage" id="pstage" aria-live="polite"><div class="pbox" id="pbox"></div></div>
 <i class="pprog" id="pprog" aria-hidden="true"></i>
@@ -753,7 +747,7 @@ document.querySelectorAll('.clip').forEach(function(f){
     try{history.replaceState(null,'','#slide-'+(i+1));}catch(e){}
   }
   function scale(){var k=Math.min(innerWidth/1600,innerHeight/900);box.style.transform='scale('+k+')';}
-  function go(n){i=Math.max(0,Math.min(slides.length-1,n));render();}
+  function go(n){box.querySelectorAll('video').forEach(function(v){v.pause()});i=Math.max(0,Math.min(slides.length-1,n));render();}
   function start(n){build();on=true;document.body.classList.add('presenting');scale();go(n||0);
     var el=document.documentElement;if(el.requestFullscreen&&!document.fullscreenElement){el.requestFullscreen().catch(function(){});}}
   function stop(){on=false;document.body.classList.remove('presenting');box.innerHTML='';
@@ -767,7 +761,7 @@ document.querySelectorAll('.clip').forEach(function(f){
   document.getElementById('pbprev').onclick=function(){go(i-1)};
   document.getElementById('pbnext').onclick=function(){go(i+1)};
   document.getElementById('pbexit').onclick=stop;
-  stage.addEventListener('click',function(e){if(e.target.closest('a'))return;go(e.clientX>innerWidth/3?i+1:i-1);});
+  stage.addEventListener('click',function(e){if(e.target.closest('a,video,iframe,figure.clip'))return;go(e.clientX>innerWidth/3?i+1:i-1);});
   addEventListener('keydown',function(e){
     if(!on){if((e.key==='p'||e.key==='P')&&!e.metaKey&&!e.ctrlKey&&!/input|textarea/i.test(e.target.tagName)){e.preventDefault();btn.click();}return;}
     var k=e.key;
