@@ -658,7 +658,7 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
   <div class="wrap">
     <div class="label mono rv"><span class="tag">03 · The ideas</span></div>
     <h2 class="big rv" style="color:#fff">Seven <span style="color:var(--yellow)">TikTok ideas.</span></h2>
-    <div class="ix rv" role="navigation" aria-label="Ideas index"><a href="#idea-fan-cam" class="ix-chip"><b>01</b><span>Fan Cam</span></a><a href="#idea-fan-bot" class="ix-chip"><b>02</b><span>Fan Bot</span></a><a href="#idea-offcuts" class="ix-chip"><b>03</b><span>Offcuts</span></a><a href="#idea-one-word-challenge" class="ix-chip"><b>04</b><span>One Word Challenge</span></a><a href="#idea-inner-thoughts" class="ix-chip ph-chip"><b>05</b><span>Inner Thoughts</span></a><a href="#idea-fan-voiceover" class="ix-chip"><b>06</b><span>Fan Voiceover</span></a><a href="#idea-auto-tune-offcuts" class="ix-chip"><b>07</b><span>Auto-Tune Offcuts</span></a></div>
+    <div class="ix rv" role="navigation" aria-label="Ideas index"><a href="#idea-fan-cam" class="ix-chip"><b>01</b><span>Fan Cam</span></a><a href="#idea-fan-bot" class="ix-chip"><b>02</b><span>Fan Bot</span></a><a href="#idea-offcuts" class="ix-chip"><b>03</b><span>Offcuts</span></a><a href="#idea-one-word-challenge" class="ix-chip"><b>04</b><span>One Word Challenge</span></a><a href="#idea-inner-thoughts" class="ix-chip"><b>05</b><span>Inner Thoughts</span></a><a href="#idea-fan-voiceover" class="ix-chip"><b>06</b><span>Fan Voiceover</span></a><a href="#idea-auto-tune-offcuts" class="ix-chip"><b>07</b><span>Auto-Tune Offcuts</span></a></div>
   </div>
 </section>
 
@@ -822,7 +822,11 @@ document.addEventListener('play',function(e){document.querySelectorAll('video').
   document.getElementById('pbprev').onclick=function(){go(i-1)};
   document.getElementById('pbnext').onclick=function(){go(i+1)};
   document.getElementById('pbexit').onclick=stop;
-  stage.addEventListener('click',function(e){if(e.target.closest('a,button,video,iframe,figure.clip,[data-lb]'))return;go(e.clientX>innerWidth/3?i+1:i-1);});
+  stage.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');
+    if(a){var id=a.getAttribute('href').slice(1),t=document.getElementById(id);
+      if(t){e.preventDefault();for(var k=0;k<slides.length;k++){var el=slides[k].part||slides[k].src;if(el===t||el.contains(t)){go(k);return;}}}}
+    if(e.target.closest('a,button,video,iframe,figure.clip,[data-lb]'))return;go(e.clientX>innerWidth/3?i+1:i-1);});
   addEventListener('keydown',function(e){
     if(!on){if((e.key==='p'||e.key==='P')&&!e.metaKey&&!e.ctrlKey&&!/input|textarea/i.test(e.target.tagName)){e.preventDefault();btn.click();}return;}
     var k=e.key;
