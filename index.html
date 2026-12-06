@@ -280,6 +280,28 @@ body.presenting .pprog{display:block}
 .deck-link{display:inline-block;background:#000;color:var(--yellow);text-decoration:none;padding:9px 13px}
 .deck-link:hover{background:var(--yellow);color:#000}
 
+
+/* CLIP SLIDES */
+.clip-g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:center}
+.clip-k{display:inline-block;border:1.5px solid currentColor;padding:6px 10px;margin-bottom:18px}
+.clip-src{margin-top:26px;opacity:.55}
+.clips{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+.clips.n2{grid-template-columns:repeat(2,minmax(0,240px));justify-content:start}
+.clip{aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111;position:relative;border:2px solid rgba(255,255,255,.18)}
+.clip-s:not(.dark) .clip{background:#eee;border-color:rgba(0,0,0,.12)}
+.clip video,.clip iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;background:#000}
+.clip-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:18px;background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,0) 60%)}
+.clip-s:not(.dark) .clip-ph{background:linear-gradient(to top,rgba(0,0,0,.12),rgba(0,0,0,0) 60%)}
+.clip-ph .mono{font-size:10px;opacity:.6}
+.clip-ph b{font-family:var(--font-display);font-weight:600;text-transform:uppercase;font-size:clamp(20px,1.7vw,26px);line-height:.95}
+.clip-ph small{font-size:12px;opacity:.7}
+.clip-ph .play{position:absolute;top:50%;left:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--yellow)}
+.clip-ph .play::after{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 18px;border-color:transparent transparent transparent #000}
+.clip.has-media .clip-ph{display:none}
+@media(max-width:1000px){.clip-g{grid-template-columns:1fr}.clips,.clips.n2{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.clips,.clips.n2{grid-template-columns:repeat(3,62vw);overflow-x:auto;scroll-snap-type:x mandatory}.clip{scroll-snap-align:start}}
+.pbox .clips{max-width:820px}.pbox .clips.n2{grid-template-columns:repeat(2,minmax(0,270px))}
+
 /* thanks */
 .thanks .lockup{font-size:clamp(90px,14vw,230px)}
 
@@ -472,6 +494,97 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<!-- 02 INSIGHTS: clip slides (videos drop in via data-video / data-tiktok) -->
+<section id="clips-1" class="clip-s dark">
+  <div class="wrap">
+    <div class="clip-g">
+      <div>
+        <div class="label mono rv"><span class="tag">02 · Insights</span><span>Insight</span></div>
+        <p class="mono clip-k rv">Lo-fi is the norm</p>
+        <h2 class="h rv"><span>Handheld beats polished.</span></h2>
+        <div class="body rv"><p>On TikTok, a polished edit reads as an ad. Natalia’s best performers look like they were shot by a mate on a phone.</p></div>
+        <p class="mono clip-src rv">Natalia’s work</p>
+      </div>
+      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“That one friend who…”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Unpacking the gift bag</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Posing products like a fish</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="clips-2" class="clip-s ">
+  <div class="wrap">
+    <div class="clip-g">
+      <div>
+        <div class="label mono rv"><span class="tag">02 · Insights</span><span>Insight</span></div>
+        <p class="mono clip-k rv">Short wins</p>
+        <h2 class="h rv"><span>Around 13 seconds.</span></h2>
+        <div class="body rv"><p>One idea, one beat, out. The references average ~13 seconds, so every No.1 Fan TikTok is built for one payoff.</p></div>
+        <p class="mono clip-src rv">Natalia’s work</p>
+      </div>
+      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>1 Eat · 2 Sleep · 3 Dunk</b><small>McDonald’s × Globetrotters</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“Describe yourself in 9 words”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“When do you drink milk?”</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="clips-3" class="clip-s dark">
+  <div class="wrap">
+    <div class="clip-g">
+      <div>
+        <div class="label mono rv"><span class="tag">02 · Insights</span><span>Insight</span></div>
+        <p class="mono clip-k rv">Text hooks do the work</p>
+        <h2 class="h rv"><span>Frame one says why to stay.</span></h2>
+        <div class="body rv"><p>11 of 17 open on an on-screen caption, like “POV:” or “Me when…”, so the viewer knows the joke before the first word is spoken.</p></div>
+        <p class="mono clip-src rv">Natalia’s work</p>
+      </div>
+      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>POV: skill + product, one take</b><small>McDonald’s × Globetrotters</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Binge-watching “flow state”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“My standards are too high”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="clips-4" class="clip-s ">
+  <div class="wrap">
+    <div class="clip-g">
+      <div>
+        <div class="label mono rv"><span class="tag">02 · Insights</span><span>So No.1 Fan needs to</span></div>
+        <p class="mono clip-k rv">Look like TikTok</p>
+        <h2 class="h rv"><span>Handheld, vertical, to camera.</span></h2>
+        <div class="body rv"><p>Clipped long-form looks like an ad on arrival. Native talking-to-camera feels like a friend’s post.</p></div>
+        <p class="mono clip-src rv">Natalia’s work</p>
+      </div>
+      <div class="clips n3"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“My first real football hero”</b><small>McDonald’s × The Unused Subs</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“What was your shirt of choice?”</b><small>McDonald’s × The Unused Subs</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“I can’t believe she kicked that”</b><small>Samsung NZ</small><i class="play" aria-hidden="true"></i></div></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="clips-5" class="clip-s dark">
+  <div class="wrap">
+    <div class="clip-g">
+      <div>
+        <div class="label mono rv"><span class="tag">02 · Insights</span><span>So No.1 Fan needs to</span></div>
+        <p class="mono clip-k rv">Tell a new story</p>
+        <h2 class="h rv"><span>Not a shorter one.</span></h2>
+        <div class="body rv"><p>YouTube is the fan talking about the player. TikTok is the fan with the player, live, in the moment.</p></div>
+        <p class="mono clip-src rv">Natalia’s work</p>
+      </div>
+      <div class="clips n2"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Fans and family are the story</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Teammate whiteboard quiz</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="clips-6" class="clip-s ">
+  <div class="wrap">
+    <div class="clip-g">
+      <div>
+        <div class="label mono rv"><span class="tag">02 · Insights</span><span>So No.1 Fan needs to</span></div>
+        <p class="mono clip-k rv">Work for non-fans</p>
+        <h2 class="h rv"><span>No footy knowledge required.</span></h2>
+        <div class="body rv"><p>Families teasing each other is universal, and that’s where sport on TikTok is growing.</p></div>
+        <p class="mono clip-src rv">Natalia’s work</p>
+      </div>
+      <div class="clips n2"><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>Don’t Spill the Milk challenge</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure><figure class="clip rv" data-video="" data-tiktok=""><div class="clip-ph"><span class="mono">Clip to come</span><b>“Breakfast of Champions”</b><small>Anchor × Auckland FC</small><i class="play" aria-hidden="true"></i></div></figure></div>
+    </div>
+  </div>
+</section>
+
 <!-- 02 INSIGHTS: Natalia's work -->
 <section id="creds" class="dark">
   <div class="wrap">
@@ -589,10 +702,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   } else els.forEach(function(el){el.classList.add('in')});
   var links=document.querySelectorAll('.nav-links a');
   var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)=='today'?'recap':a.getAttribute('href').slice(1)]=a});
-  var group={today:'recap',recap:'recap',results:'recap',outlier:'recap',opportunity:'recap',pillars:'recap','ideas-list':'ideas',rewards:'insight',creds:'insight'};
+  var group={today:'recap',recap:'recap',results:'recap',outlier:'recap',opportunity:'recap',pillars:'recap','ideas-list':'ideas',rewards:'insight',creds:'insight','clips-1':'insight','clips-2':'insight','clips-3':'insight','clips-4':'insight','clips-5':'insight','clips-6':'insight'};
   var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var id=group[e.target.id]||e.target.id;links.forEach(function(a){a.classList.remove('on')});if(map[id])map[id].classList.add('on');}})},{rootMargin:'-45% 0px -50% 0px'});
   document.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
 })();
+</script>
+<script>
+/* Fill clip players: set data-video="assets/clips/x.mp4" or data-tiktok="<video id>" on a .clip */
+document.querySelectorAll('.clip').forEach(function(f){
+  var v=f.getAttribute('data-video'),t=f.getAttribute('data-tiktok');
+  if(v){var el=document.createElement('video');el.src=v;el.controls=true;el.playsInline=true;el.preload='metadata';el.loop=true;f.appendChild(el);f.classList.add('has-media');}
+  else if(t){var fr=document.createElement('iframe');fr.src='https://www.tiktok.com/embed/v2/'+t;fr.allow='autoplay; encrypted-media; fullscreen';fr.loading='lazy';f.appendChild(fr);f.classList.add('has-media');}
+});
 </script>
 <div class="pstage" id="pstage" aria-live="polite"><div class="pbox" id="pbox"></div></div>
 <i class="pprog" id="pprog" aria-hidden="true"></i>
