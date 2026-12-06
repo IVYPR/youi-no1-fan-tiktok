@@ -275,7 +275,9 @@ body.presenting .pprog{display:block}
 .eg{display:inline-flex;align-items:baseline;gap:6px;border:1.5px solid #000;padding:4px 9px;text-decoration:none;font-size:13px;line-height:1.2;transition:background .15s}
 .eg b{font-weight:700}
 .eg small{font-size:11px;opacity:.6}
-.eg::after{content:"↗";font-weight:800;font-size:11px}
+.eg::after{content:"▶";font-weight:800;font-size:9px}
+.eg.eg-d::after{content:none}
+button.eg{background:transparent;color:inherit}
 .eg:hover{background:var(--yellow)}
 .pr-card .egs{margin-top:auto;padding-top:6px}
 .deck-link{display:inline-block;background:#000;color:var(--yellow);text-decoration:none;padding:9px 13px}
@@ -319,6 +321,57 @@ body.presenting .pprog{display:block}
 footer{background:#000;color:rgba(255,255,255,.6);padding:28px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:600px){section{min-height:auto}.cover{min-height:100svh}}
+
+/* EMBEDDED REFERENCES + LIGHTBOX */
+button.eg{font:inherit;cursor:pointer;text-align:left}
+.ref{grid-template-columns:76px 1fr;gap:0 14px;align-items:center;padding:8px;cursor:pointer;font:inherit;color:inherit;background:none;text-align:left;width:100%}
+.ref .ref-th{grid-row:1;grid-column:1;width:76px;height:76px;background:#111 center/cover no-repeat;position:relative;display:block}
+.ref-th::after{content:"";position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M12 9l9 6-9 6z'/%3E%3C/svg%3E") center/100% no-repeat}
+.ref-th-tt{background:#000;color:#fff}
+.ref-th-tt b{position:absolute;left:6px;top:6px;font-size:9px;font-weight:700}
+.ref .ref-tx{grid-column:2;grid-row:1;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.ref .ref-tx span{font-size:14px;line-height:1.3;font-weight:600}
+.ref-cl i{background:#000;color:var(--yellow)}
+.hook-list{grid-template-columns:repeat(5,1fr)}
+.hook-list li.hk{position:relative;aspect-ratio:1;background:#000 center/cover no-repeat;cursor:pointer;justify-content:space-between;overflow:hidden}
+.hook-list li.hk::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,.1) 55%,rgba(0,0,0,.45))}
+.hook-list li.hk>*{position:relative}
+.hook-list li.hk span{margin-top:auto}
+.hook-list li.hk .play{position:absolute;right:14px;top:14px;width:36px;height:36px;border-radius:50%;background:var(--yellow)}
+.hook-list li.hk .play::after{content:"";position:absolute;left:14px;top:10px;border-style:solid;border-width:8px 0 8px 12px;border-color:transparent transparent transparent #000}
+.hook-list li.hk:hover{outline:3px solid var(--yellow);outline-offset:-3px}
+.pbox .hook-list li.hk{aspect-ratio:5/4}
+.hk-more{position:absolute!important;left:18px;bottom:auto;top:52px;font-size:10px;font-family:var(--font-body);background:var(--yellow);color:#000;padding:3px 6px;cursor:pointer;text-transform:uppercase;letter-spacing:.08em}
+.ins-g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(28px,4vh,44px)}
+.ins{border:2px solid rgba(255,255,255,.85);padding:22px 22px 20px;display:flex;flex-direction:column;gap:10px}
+.ins .n{font-family:var(--font-display);font-weight:600;color:var(--yellow);font-size:34px;line-height:.8}
+.ins h3{font-family:var(--font-display);font-weight:600;text-transform:uppercase;font-size:clamp(26px,2.2vw,34px);line-height:.92}
+.ins p{font-size:15px;line-height:1.45;opacity:.85}
+.ins .egs{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.eg.eg-d{background:transparent;border:1.5px solid var(--yellow);color:#fff;padding:5px 9px;font-size:12px}
+.eg.eg-d b{font-weight:600}
+.eg.eg-d:hover{background:var(--yellow);color:#000}
+@media(max-width:900px){.ins-g{grid-template-columns:1fr}.hook-list{grid-template-columns:1fr 1fr}}
+.clip.has-media{position:relative}
+.clip-x{position:absolute;top:10px;right:10px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.clip-x:hover{background:var(--yellow);color:#000}
+.clip-x svg{width:18px;height:18px}
+.lb{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff}
+.lb.on{display:flex}
+.lb-media{display:flex;align-items:center;justify-content:center;max-width:92vw;max-height:80vh}
+.lb-media video{max-width:92vw;max-height:80vh;width:auto;height:80vh;background:#000;border-radius:12px}
+.lb-media video.land{height:auto;width:min(92vw,142vh)}
+.lb-media iframe{border:0;background:#000;border-radius:12px}
+.lb-media iframe.yt{width:min(92vw,142vh);aspect-ratio:16/9;height:auto}
+.lb-media iframe.tt{height:80vh;aspect-ratio:9/16;width:auto}
+.lb-cap{text-align:center;display:flex;flex-direction:column;gap:3px}
+.lb-cap b{font-family:var(--font-display);font-weight:600;text-transform:uppercase;font-size:26px;line-height:1}
+.lb-cap small{font-size:13px;opacity:.65}
+.lb-x{position:absolute;top:18px;right:18px;background:var(--yellow);color:#000;border:0;border-radius:999px;padding:10px 16px;font:700 13px/1 var(--font-body);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:rgba(0,0,0,.4);color:#fff;font-size:28px;cursor:pointer}
+.lb-nav:hover{background:var(--yellow);color:#000}
+.lb-p{left:18px}.lb-n{right:18px}
+.lb-hint{font-size:11px;opacity:.45;letter-spacing:.1em;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -446,7 +499,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 02 INSIGHT (from Natalia's No.1 Fan Cam deck) -->
+<!-- 02 WHAT WE KNOW -->
 <section id="insight" class="dark">
   <div class="wrap">
     <div class="label mono rv"><span class="tag">02 · What we know</span></div>
@@ -468,16 +521,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="body rv" style="margin-top:28px"><p>We looked at 17 TikTok-first pieces across Anchor × Auckland FC, Samsung NZ and McDonald’s. None is NRL, AFL or insurance, so we read them for format and tone, not category.</p></div>
       </div>
       <dl class="series rv">
-        <div><dt class="mono">Lo-fi is the norm</dt><dd>Handheld beats polished.</dd><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>“That one friend who…”</b><small>Samsung NZ</small></a><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>Unpacking the gift bag</b><small>Anchor × Auckland FC</small></a></span></div>
-        <div><dt class="mono">Short wins</dt><dd>The references average ~13 seconds.</dd><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>1 Eat · 2 Sleep · 3 Dunk</b><small>McDonald’s × Globetrotters</small></a><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>“Describe yourself in 9 words”</b><small>Samsung NZ</small></a></span></div>
-        <div><dt class="mono">Text hooks do the work</dt><dd>11 of 17 open on a caption: “POV:”, “Me when…”</dd><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>POV: skill + product, one take</b><small>McDonald’s × Globetrotters</small></a><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>Binge-watching “flow state”</b><small>Samsung NZ</small></a></span></div>
+        <div><dt class="mono">Lo-fi is the norm</dt><dd>Handheld beats polished.</dd><span class="egs"><i class="mono">e.g.</i><button type="button" class="eg" data-lb="assets/clips/ref-3.mp4" data-lb-type="video" data-lb-title="“That one friend who…”" data-lb-sub="Samsung NZ"><b>“That one friend who…”</b><small>Samsung NZ</small></button><button type="button" class="eg" data-lb="assets/clips/ref-8.mp4" data-lb-type="video" data-lb-title="Unpacking the gift bag" data-lb-sub="Anchor × Auckland FC"><b>Unpacking the gift bag</b><small>Anchor × Auckland FC</small></button></span></div>
+        <div><dt class="mono">Short wins</dt><dd>The references average ~13 seconds.</dd><span class="egs"><i class="mono">e.g.</i><button type="button" class="eg" data-lb="assets/clips/ref-17.mp4" data-lb-type="video" data-lb-title="1 Eat · 2 Sleep · 3 Dunk" data-lb-sub="McDonald’s × Globetrotters"><b>1 Eat · 2 Sleep · 3 Dunk</b><small>McDonald’s × Globetrotters</small></button><button type="button" class="eg" data-lb="assets/clips/ref-11.mp4" data-lb-type="video" data-lb-title="“Describe yourself in 9 words”" data-lb-sub="Samsung NZ"><b>“Describe yourself in 9 words”</b><small>Samsung NZ</small></button></span></div>
+        <div><dt class="mono">Text hooks do the work</dt><dd>11 of 17 open on a caption: “POV:”, “Me when…”</dd><span class="egs"><i class="mono">e.g.</i><button type="button" class="eg" data-lb="assets/clips/ref-4.mp4" data-lb-type="video" data-lb-title="POV: skill + product, one take" data-lb-sub="McDonald’s × Globetrotters"><b>POV: skill + product, one take</b><small>McDonald’s × Globetrotters</small></button><button type="button" class="eg" data-lb="assets/clips/ref-15.mp4" data-lb-type="video" data-lb-title="Binge-watching “flow state”" data-lb-sub="Samsung NZ"><b>Binge-watching “flow state”</b><small>Samsung NZ</small></button></span></div>
       </dl>
     </div>
     <h3 class="mini-h rv">What this means for No.1 Fan:</h3>
     <div class="ph-grid principles">
-      <div class="pr-card rv"><h3>Look like TikTok</h3><p>Handheld, vertical, talking to camera. Content made for the feed feels native.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>“My first real football hero”</b><small>McDonald’s × The Unused Subs</small></a></span></div>
-      <div class="pr-card rv"><h3>Tell a new story, not a shorter one</h3><p>YouTube is the fan talking about the player. TikTok is the fan with the player, live.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>Fans and family are the story</b><small>Anchor × Auckland FC</small></a></span></div>
-      <div class="pr-card rv"><h3>Work for non-fans</h3><p>Families teasing each other need no footy knowledge, and that’s where sport on TikTok is growing.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>Don’t Spill the Milk challenge</b><small>Anchor × Auckland FC</small></a></span></div>
+      <div class="pr-card rv"><h3>Look like TikTok</h3><p>Handheld, vertical, talking to camera. Content made for the feed feels native.</p><span class="egs"><i class="mono">e.g.</i><button type="button" class="eg" data-lb="assets/clips/ref-5.mp4" data-lb-type="video" data-lb-title="“My first real football hero”" data-lb-sub="McDonald’s × The Unused Subs"><b>“My first real football hero”</b><small>McDonald’s × The Unused Subs</small></button></span></div>
+      <div class="pr-card rv"><h3>Tell a new story, not a shorter one</h3><p>YouTube is the fan talking about the player. TikTok is the fan with the player, live.</p><span class="egs"><i class="mono">e.g.</i><button type="button" class="eg" data-lb="assets/clips/ref-1.mp4" data-lb-type="video" data-lb-title="Fans and family are the story" data-lb-sub="Anchor × Auckland FC"><b>Fans and family are the story</b><small>Anchor × Auckland FC</small></button></span></div>
+      <div class="pr-card rv"><h3>Work for non-fans</h3><p>Families teasing each other need no footy knowledge, and that’s where sport on TikTok is growing.</p><span class="egs"><i class="mono">e.g.</i><button type="button" class="eg" data-lb="assets/clips/ref-6.mp4" data-lb-type="video" data-lb-title="Don’t Spill the Milk challenge" data-lb-sub="Anchor × Auckland FC"><b>Don’t Spill the Milk challenge</b><small>Anchor × Auckland FC</small></button></span></div>
     </div>
   </div>
 </section>
@@ -567,18 +620,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 02 INSIGHTS: Natalia's work -->
+<!-- 02 CREDENTIALS -->
 <section id="creds" class="dark">
   <div class="wrap">
     <div class="label mono rv"><span class="tag">02 · What we know</span><span>Credentials</span></div>
-    <h2 class="h rv"><span>Natalia’s TikTok work.</span></h2>
-    <div class="body rv"><p>These insights come from Natalia’s own TikTok-first work across football, tech and quick service: lo-fi, short, fan-led and opening on a text hook. The same principles shape No.1 Fan on TikTok.</p></div>
-    <div class="creds"><article class="cr rv"><span class="mono cr-k">Football club partnership</span><h3>Anchor × Auckland FC</h3><span class="cr-n">7 TikToks</span><ul><li>Fans and family are the story</li><li>Teammate whiteboard quiz</li><li>Don’t Spill the Milk challenge</li><li>Podcast audio over match day</li><li>Unpacking the gift bag</li><li>“Breakfast of Champions”</li><li>“When do you drink milk?”</li></ul></article><article class="cr rv"><span class="mono cr-k">Product in everyday life</span><h3>Samsung NZ</h3><span class="cr-n">6 TikToks</span><ul><li>“That one friend who…”</li><li>“Describe yourself in 9 words”</li><li>Posing products like a fish</li><li>“I can’t believe she kicked that”</li><li>Binge-watching “flow state”</li><li>“My standards are too high”</li></ul></article><article class="cr rv"><span class="mono cr-k">Sport talent + product</span><h3>McDonald’s × Globetrotters</h3><span class="cr-n">2 TikToks</span><ul><li>POV: skill + product, one take</li><li>1 Eat · 2 Sleep · 3 Dunk</li></ul></article><article class="cr rv"><span class="mono cr-k">Football podcast partnership</span><h3>McDonald’s × The Unused Subs</h3><span class="cr-n">2 TikToks</span><ul><li>“My first real football hero”</li><li>“What was your shirt of choice?”</li></ul></article></div>
-    <div class="cr-stats">
-      <div class="rv"><b>17</b><p>TikTok pieces across four brand partnerships</p></div>
-      <div class="rv"><b>~13s</b><p>Average length</p></div>
-      <div class="rv"><b>11/17</b><p>Open on a text hook</p></div>
-    </div>
+    <h2 class="h rv"><span>More from our TikTok-first work.</span></h2>
+    <div class="body rv"><p>We’ve made TikTok-first content for Anchor × Auckland FC, Samsung NZ and McDonald’s. Beyond lo-fi, short and hook-led, here’s what else carries over to No.1 Fan.</p></div>
+    <div class="ins-g"><article class="ins rv"><span class="n">01</span><h3>Make it a series.</h3><p>A recurring format gives people a reason to come back for the next one.</p><span class="egs"><button type="button" class="eg eg-d" data-lb="assets/clips/grwm-1.mp4" data-lb-type="video" data-lb-title="GRWM, episode 1" data-lb-sub=""><b>▶ GRWM, episode 1</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/grwm-3.mp4" data-lb-type="video" data-lb-title="GRWM, episode 3" data-lb-sub=""><b>▶ GRWM, episode 3</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/ref-19.mp4" data-lb-type="video" data-lb-title="GRWM: Wife" data-lb-sub=""><b>▶ GRWM: Wife</b></button></span></article><article class="ins rv"><span class="n">02</span><h3>Ask a question.</h3><p>A question in the caption turns viewers into commenters.</p><span class="egs"><button type="button" class="eg eg-d" data-lb="assets/clips/ref-10.mp4" data-lb-type="video" data-lb-title="“When do you drink milk?”" data-lb-sub=""><b>▶ “When do you drink milk?”</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/ref-18.mp4" data-lb-type="video" data-lb-title="“What was your shirt of choice?”" data-lb-sub=""><b>▶ “What was your shirt of choice?”</b></button></span></article><article class="ins rv"><span class="n">03</span><h3>Let objects tell the story.</h3><p>Keepsakes and memorabilia do the remembering, so nobody has to explain the history.</p><span class="egs"><button type="button" class="eg eg-d" data-lb="assets/clips/memory-box-brooke.mp4" data-lb-type="video" data-lb-title="Memory box: Brooke" data-lb-sub=""><b>▶ Memory box: Brooke</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/memory-box-jackson.mp4" data-lb-type="video" data-lb-title="Memory box: Jackson" data-lb-sub=""><b>▶ Memory box: Jackson</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/memory-box-sophie.mp4" data-lb-type="video" data-lb-title="Memory box: Sophie" data-lb-sub=""><b>▶ Memory box: Sophie</b></button></span></article><article class="ins rv"><span class="n">04</span><h3>Go back to the start.</h3><p>Old photos and home video show how someone got here in seconds.</p><span class="egs"><button type="button" class="eg eg-d" data-lb="assets/clips/me-in-the-making-1.mp4" data-lb-type="video" data-lb-title="Me in the making 1" data-lb-sub=""><b>▶ Me in the making 1</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/me-in-the-making-2.mp4" data-lb-type="video" data-lb-title="Me in the making 2" data-lb-sub=""><b>▶ Me in the making 2</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/me-in-the-making-3.mp4" data-lb-type="video" data-lb-title="Me in the making 3" data-lb-sub=""><b>▶ Me in the making 3</b></button></span></article><article class="ins rv"><span class="n">05</span><h3>Sound does half the work.</h3><p>Audio-led edits hold attention even when the picture is simple.</p><span class="egs"><button type="button" class="eg eg-d" data-lb="assets/clips/ref-13.mp4" data-lb-type="video" data-lb-title="ASMR" data-lb-sub=""><b>▶ ASMR</b></button><button type="button" class="eg eg-d" data-lb="assets/clips/ref-7.mp4" data-lb-type="video" data-lb-title="Podcast audio over match day" data-lb-sub=""><b>▶ Podcast audio over match day</b></button></span></article><article class="ins rv"><span class="n">06</span><h3>Simple edit tricks keep it moving.</h3><p>Cut-outs and overlays add a new beat without a new shoot.</p><span class="egs"><button type="button" class="eg eg-d" data-lb="assets/clips/cut-out-overlays.mp4" data-lb-type="video" data-lb-title="Cut-out overlays" data-lb-sub=""><b>▶ Cut-out overlays</b></button></span></article></div>
   </div>
 </section>
 
@@ -596,19 +644,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <article class="idea-row rv" id="idea-fan-cam">
       <div class="idea-head"><span class="idea-n">01</span><h3>Fan Cam</h3><p class="idea-k">The day through the player’s eyes.</p></div>
       <div class="idea-body"><p>On the No.1 Fan shoot day, we clip a small camera to the player’s chest and see the day through their eyes. Their best mate spots them walking onto set, has a crack at what they’re wearing, then pulls them in for a hug.</p><p>Later, when the mate starts telling a story in the interview, the player turns towards them and we catch the grin that says they’re about to give something away. The fan is the one we see. The player is the voice we hear just behind the camera.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=YGB8wuDGiWk" target="_blank" rel="noopener"><i class="mono">YouTube</i><span>Brisbane Heat’s helmet cam for the player’s-eye view</span><em aria-hidden="true">↗</em></a><a class="ref ref-tt" href="https://www.tiktok.com/@soccerpovheadcam/video/7621252025594039584" target="_blank" rel="noopener"><i class="mono">TikTok</i><span>@soccerpovheadcam POV head cam</span><em aria-hidden="true">↗</em></a></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=YGB8wuDGiWk" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/YGB8wuDGiWk?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="Brisbane Heat’s helmet cam for the player’s-eye view" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/YGB8wuDGiWk/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>Brisbane Heat’s helmet cam for the player’s-eye view</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@soccerpovheadcam/video/7621252025594039584" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7621252025594039584?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@soccerpovheadcam POV head cam" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@soccerpovheadcam POV head cam</span></span></a><button type="button" class="ref ref-cl" data-lb="assets/clips/spin-the-camera.mp4" data-lb-type="video" data-lb-title="Spin the camera: a 360 camera on shoot day" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/spin-the-camera.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Spin the camera: a 360 camera on shoot day</span></span></button><button type="button" class="ref ref-cl" data-lb="assets/clips/hook-pov.mp4" data-lb-type="video" data-lb-title="POV opening" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/hook-pov.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>POV opening</span></span></button></div>
     </article><article class="idea-row rv" id="idea-fan-bot">
       <div class="idea-head"><span class="idea-n">02</span><h3>Fan Bot</h3><p class="idea-k">The red-carpet slow-mo treatment.</p></div>
       <div class="idea-body"><p>Give the player and their No.1 Fan the red-carpet slow-mo treatment. Put a footy in the hands of two best mates and ask, “Show us the kick.”</p><p>We hear them negotiate who kicks and who marks, then the camera sweeps around the pair in slow motion. Cut back to full speed for their verdict.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@colewalliser/video/7477654644299238686" target="_blank" rel="noopener"><i class="mono">TikTok</i><span>@colewalliser slow-mo reference</span><em aria-hidden="true">↗</em></a><a class="ref ref-yt" href="https://www.youtube.com/watch?v=QV-nCSlRY2c" target="_blank" rel="noopener"><i class="mono">YouTube</i><span>E!’s two-person GlamBOTs for the camera move and framing</span><em aria-hidden="true">↗</em></a></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@colewalliser/video/7477654644299238686" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7477654644299238686?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@colewalliser slow-mo reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@colewalliser slow-mo reference</span></span></a><a class="ref ref-yt" href="https://www.youtube.com/watch?v=QV-nCSlRY2c" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/QV-nCSlRY2c?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="E!’s two-person GlamBOTs for the camera move and framing" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/QV-nCSlRY2c/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>E!’s two-person GlamBOTs for the camera move and framing</span></span></a><button type="button" class="ref ref-cl" data-lb="assets/clips/spin-the-table.mp4" data-lb-type="video" data-lb-title="Spin the table" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/spin-the-table.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Spin the table</span></span></button><button type="button" class="ref ref-cl" data-lb="assets/clips/hook-super-slow-mo.mp4" data-lb-type="video" data-lb-title="Super slow-mo" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/hook-super-slow-mo.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Super slow-mo</span></span></button></div>
     </article><article class="idea-row rv" id="idea-offcuts">
       <div class="idea-head"><span class="idea-n">03</span><h3>Offcuts</h3><p class="idea-k">The one thing they keep doing.</p></div>
       <div class="idea-body"><p>Find the one thing the player keeps doing throughout the interview. Maybe every answer starts with “The thing about that is…”, or every story gets interrupted by their own laugh.</p><p>Cut the moments together and keep the fan in frame. The best ending is the best mate mouthing the words before the player says them.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=9EXeweMO520" target="_blank" rel="noopener"><i class="mono">YouTube</i><span>Federer and Nadal for the recurring laugh</span><em aria-hidden="true">↗</em></a><a class="ref ref-tt" href="https://www.tiktok.com/@misskimberlyclark/video/7069217525787151658" target="_blank" rel="noopener"><i class="mono">TikTok</i><span>@misskimberlyclark supercut reference</span><em aria-hidden="true">↗</em></a></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=9EXeweMO520" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/9EXeweMO520?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="Federer and Nadal for the recurring laugh" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/9EXeweMO520/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>Federer and Nadal for the recurring laugh</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@misskimberlyclark/video/7069217525787151658" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7069217525787151658?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@misskimberlyclark supercut reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@misskimberlyclark supercut reference</span></span></a><button type="button" class="ref ref-cl" data-lb="assets/clips/interviews-1.mp4" data-lb-type="video" data-lb-title="Interview format, short cut" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/interviews-1.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Interview format, short cut</span></span></button><button type="button" class="ref ref-cl" data-lb="assets/clips/interviews-2.mp4" data-lb-type="video" data-lb-title="Interview format, two-hander" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/interviews-2.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Interview format, two-hander</span></span></button></div>
     </article><article class="idea-row rv" id="idea-one-word-challenge">
       <div class="idea-head"><span class="idea-n">04</span><h3>One Word Challenge</h3><p class="idea-k">One true story, one word at a time.</p></div>
       <div class="idea-body"><p>Ask the player and fan to tell a true story they share, taking turns to say one word each. Give them something specific, like “Tell us about the time you drove to the wrong oval.”</p><p>Keep both faces in shot. Half the fun is watching Dad realise which detail his daughter is about to add.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@shootimpro/video/7304382355169463584" target="_blank" rel="noopener"><i class="mono">TikTok</i><span>@shootimpro one word story</span><em aria-hidden="true">↗</em></a><a class="ref ref-yt" href="https://www.youtube.com/watch?v=7eF0MpnFVnw" target="_blank" rel="noopener"><i class="mono">YouTube</i><span>Two-person One Word Story demo for how the game works</span><em aria-hidden="true">↗</em></a></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@shootimpro/video/7304382355169463584" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7304382355169463584?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@shootimpro one word story" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@shootimpro one word story</span></span></a><a class="ref ref-yt" href="https://www.youtube.com/watch?v=7eF0MpnFVnw" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/7eF0MpnFVnw?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="Two-person One Word Story demo for how the game works" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/7eF0MpnFVnw/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>Two-person One Word Story demo for how the game works</span></span></a><button type="button" class="ref ref-cl" data-lb="assets/clips/mentor-mentee-ad-gab.mp4" data-lb-type="video" data-lb-title="The Ad Gab: two people, one conversation" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/mentor-mentee-ad-gab.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>The Ad Gab: two people, one conversation</span></span></button></div>
     </article><article class="idea-row ph-row rv" id="idea-inner-thoughts">
       <div class="idea-head"><span class="idea-n">05</span><h3>Inner Thoughts</h3><p class="idea-k">Description to come</p></div>
       <div class="idea-body"><div class="ph-note mono">Placeholder · content to come</div></div>
@@ -616,17 +664,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </article><article class="idea-row rv" id="idea-fan-voiceover">
       <div class="idea-head"><span class="idea-n">06</span><h3>Fan Voiceover</h3><p class="idea-k">The fan voices the player’s inner monologue.</p></div>
       <div class="idea-body"><p>Play a piece of match footage and ask the fan to narrate the player’s inner monologue in their best impression of the player’s voice.</p><p>Picture Cam Rayner’s mum calling his prelim goal as Cam: “I could pass. Nah, I’m having a ping. … Right, where’s the camera?” Cut to Cam hearing her impression for the first time.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@trevimoran/video/7651403841979698463" target="_blank" rel="noopener"><i class="mono">TikTok</i><span>@trevimoran voiceover reference</span><em aria-hidden="true">↗</em></a><a class="ref ref-yt" href="https://www.youtube.com/watch?v=Zce-QT7MGSE" target="_blank" rel="noopener"><i class="mono">YouTube</i><span>Bad Lip Reading’s NFL edit for the comic dubbing</span><em aria-hidden="true">↗</em></a></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@trevimoran/video/7651403841979698463" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7651403841979698463?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@trevimoran voiceover reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@trevimoran voiceover reference</span></span></a><a class="ref ref-yt" href="https://www.youtube.com/watch?v=Zce-QT7MGSE" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/Zce-QT7MGSE?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="Bad Lip Reading’s NFL edit for the comic dubbing" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/Zce-QT7MGSE/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>Bad Lip Reading’s NFL edit for the comic dubbing</span></span></a><button type="button" class="ref ref-cl" data-lb="assets/clips/ref-7.mp4" data-lb-type="video" data-lb-title="Podcast audio over match day" data-lb-sub="Anchor × Auckland FC"><span class="ref-th" style="background-image:url(assets/clips/ref-7.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Podcast audio over match day</span></span></button></div>
     </article><article class="idea-row rv" id="idea-auto-tune-offcuts">
       <div class="idea-head"><span class="idea-n">07</span><h3>Auto-Tune Offcuts</h3><p class="idea-k">The repeated phrase becomes a chorus.</p></div>
       <div class="idea-body"><p>Turn the player’s repeated phrase into a chorus. Let the first “The thing about that is…” play straight. On the next one, bring in the beat.</p><p>Build the melody from the different ways they actually say it, then let the fan’s laugh land on the last beat.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@morganjay/video/7406332350528884011" target="_blank" rel="noopener"><i class="mono">TikTok</i><span>@morganjay auto-tune reference</span><em aria-hidden="true">↗</em></a></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@morganjay/video/7406332350528884011" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7406332350528884011?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@morganjay auto-tune reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@morganjay auto-tune reference</span></span></a></div>
     </article>
   <div class="hooks" id="hooks">
       <div class="label mono rv"><span class="tag">03 · The ideas</span><span>Hooks</span></div>
       <h2 class="h rv"><span>Ten ways to open a TikTok.</span></h2>
-      <div class="body rv"><p>A shared kit of opening techniques we can pull from across all seven ideas, so the first second does the work the thumbnail used to.</p></div>
-      <ol class="hook-list"><li class="rv"><b>01</b>“3D black bar” effect</li><li class="rv"><b>02</b>Item pull</li><li class="rv"><b>03</b>Close-up / fish-eye</li><li class="rv"><b>04</b>Fly on the wall</li><li class="rv"><b>05</b>POV</li><li class="rv"><b>06</b>Walk / jump in</li><li class="rv"><b>07</b>Super slow-mo</li><li class="rv"><b>08</b>Collage</li><li class="rv"><b>09</b>POV dolly</li><li class="rv"><b>10</b>POV angles</li></ol>
+      <div class="body rv"><p>A shared kit of opening techniques we can pull from across all seven ideas, so the first second does the work the thumbnail used to. Tap any one to watch it.</p></div>
+      <ol class="hook-list"><li class="rv hk" data-lb="assets/clips/3d-black-bar.mp4" data-lb-type="video" data-lb-title="“3D black bar” effect" data-lb-sub="Hook 01" style="background-image:url(assets/clips/3d-black-bar.jpg)"><b>01</b><span>“3D black bar” effect</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-item-pull.mp4" data-lb-type="video" data-lb-title="Item pull" data-lb-sub="Hook 02" style="background-image:url(assets/clips/hook-item-pull.jpg)"><b>02</b><span>Item pull</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-close-up-fish-eye.mp4" data-lb-type="video" data-lb-title="Close-up / fish-eye" data-lb-sub="Hook 03" style="background-image:url(assets/clips/hook-close-up-fish-eye.jpg)"><b>03</b><span>Close-up / fish-eye</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-fly-on-the-wall.mp4" data-lb-type="video" data-lb-title="Fly on the wall" data-lb-sub="Hook 04" style="background-image:url(assets/clips/hook-fly-on-the-wall.jpg)"><b>04</b><span>Fly on the wall</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-pov.mp4" data-lb-type="video" data-lb-title="POV" data-lb-sub="Hook 05" style="background-image:url(assets/clips/hook-pov.jpg)"><b>05</b><span>POV</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-walk-jump-in.mp4" data-lb-type="video" data-lb-title="Walk / jump in" data-lb-sub="Hook 06" style="background-image:url(assets/clips/hook-walk-jump-in.jpg)"><b>06</b><span>Walk / jump in</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-super-slow-mo.mp4" data-lb-type="video" data-lb-title="Super slow-mo" data-lb-sub="Hook 07" style="background-image:url(assets/clips/hook-super-slow-mo.jpg)"><b>07</b><span>Super slow-mo</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-collage.mp4" data-lb-type="video" data-lb-title="Collage" data-lb-sub="Hook 08" style="background-image:url(assets/clips/hook-collage.jpg)"><b>08</b><span>Collage</span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-pov-dolly-1.mp4" data-lb-type="video" data-lb-title="POV dolly" data-lb-sub="Hook 09" style="background-image:url(assets/clips/hook-pov-dolly-1.jpg)"><b>09</b><span>POV dolly</span><i class="play" aria-hidden="true"></i><span class="hk-more mono" data-lb="assets/clips/hook-pov-dolly-2.mp4" data-lb-type="video" data-lb-title="POV dolly (2)" data-lb-sub="Hook">+1 clip</span></li><li class="rv hk" data-lb="assets/clips/hook-pov-angles.mp4" data-lb-type="video" data-lb-title="POV angles" data-lb-sub="Hook 10" style="background-image:url(assets/clips/hook-pov-angles.jpg)"><b>10</b><span>POV angles</span><i class="play" aria-hidden="true"></i></li></ol>
     </div>
   </div>
 </section>
@@ -751,7 +799,7 @@ document.addEventListener('play',function(e){document.querySelectorAll('video').
   document.getElementById('pbprev').onclick=function(){go(i-1)};
   document.getElementById('pbnext').onclick=function(){go(i+1)};
   document.getElementById('pbexit').onclick=stop;
-  stage.addEventListener('click',function(e){if(e.target.closest('a,video,iframe,figure.clip'))return;go(e.clientX>innerWidth/3?i+1:i-1);});
+  stage.addEventListener('click',function(e){if(e.target.closest('a,button,video,iframe,figure.clip,[data-lb]'))return;go(e.clientX>innerWidth/3?i+1:i-1);});
   addEventListener('keydown',function(e){
     if(!on){if((e.key==='p'||e.key==='P')&&!e.metaKey&&!e.ctrlKey&&!/input|textarea/i.test(e.target.tagName)){e.preventDefault();btn.click();}return;}
     var k=e.key;
@@ -763,6 +811,62 @@ document.addEventListener('play',function(e){document.querySelectorAll('video').
   document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement&&on){/* stay in present mode, just windowed */scale();}});
   addEventListener('resize',function(){if(on)scale();});
   var m=location.hash.match(/^#slide-(\d+)$/);if(m){start(parseInt(m[1],10)-1);}
+})();
+</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video player">
+  <button type="button" class="lb-x" id="lbx">Close ✕</button>
+  <button type="button" class="lb-nav lb-p" id="lbp" aria-label="Previous video">‹</button>
+  <button type="button" class="lb-nav lb-n" id="lbn" aria-label="Next video">›</button>
+  <div class="lb-media" id="lbm"></div>
+  <div class="lb-cap"><b id="lbt"></b><small id="lbs"></small></div>
+  <span class="lb-hint mono">Esc to close · ← → for more</span>
+</div>
+<script>
+(function(){
+  var lbEl=document.getElementById('lb'),m=document.getElementById('lbm'),t=document.getElementById('lbt'),sb=document.getElementById('lbs');
+  var group=[],idx=0;
+  // expand buttons on inline clips
+  var ico='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+  document.querySelectorAll('figure.clip.has-media').forEach(function(f){
+    var b=document.createElement('button');b.type='button';b.className='clip-x';b.setAttribute('aria-label','Watch fullscreen');b.innerHTML=ico;
+    var cap=f.querySelector('figcaption');
+    b.setAttribute('data-lb',f.getAttribute('data-video'));b.setAttribute('data-lb-type','video');
+    b.setAttribute('data-lb-title',cap&&cap.querySelector('b')?cap.querySelector('b').textContent:'');
+    b.setAttribute('data-lb-sub',cap&&cap.querySelector('small')?cap.querySelector('small').textContent:'');
+    f.appendChild(b);
+  });
+  function show(){
+    var el=group[idx];m.innerHTML='';
+    var src=el.getAttribute('data-lb'),ty=el.getAttribute('data-lb-type');
+    if(ty==='video'){var v=document.createElement('video');v.src=src;v.controls=true;v.autoplay=true;v.playsInline=true;
+      v.addEventListener('loadedmetadata',function(){if(v.videoWidth>v.videoHeight)v.classList.add('land');});m.appendChild(v);v.play().catch(function(){});}
+    else{var f=document.createElement('iframe');f.src=src;f.className=ty;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;m.appendChild(f);}
+    t.textContent=el.getAttribute('data-lb-title')||'';sb.textContent=el.getAttribute('data-lb-sub')||'';
+    var multi=group.length>1;document.getElementById('lbp').style.display=multi?'':'none';document.getElementById('lbn').style.display=multi?'':'none';
+  }
+  function open(el){
+    document.querySelectorAll('video').forEach(function(v){v.pause()});
+    var scope=el.closest('.pbox')||el.closest('.idea-row, .hooks, section')||document;
+    group=Array.prototype.slice.call(scope.querySelectorAll('[data-lb]'));idx=Math.max(0,group.indexOf(el));
+    lbEl.classList.add('on');show();
+  }
+  function close(){lbEl.classList.remove('on');m.innerHTML='';}
+  window.__lbOpen=function(){return lbEl.classList.contains('on')};
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('[data-lb]');
+    if(el&&!lbEl.contains(el)){e.preventDefault();e.stopPropagation();open(el);}
+  },true);
+  document.getElementById('lbx').onclick=close;
+  document.getElementById('lbp').onclick=function(){idx=(idx-1+group.length)%group.length;show();};
+  document.getElementById('lbn').onclick=function(){idx=(idx+1)%group.length;show();};
+  lbEl.addEventListener('click',function(e){if(e.target===lbEl)close();});
+  addEventListener('keydown',function(e){
+    if(!lbEl.classList.contains('on'))return;
+    e.stopImmediatePropagation();
+    if(e.key==='Escape'){e.preventDefault();close();}
+    else if(e.key==='ArrowRight'&&group.length>1){e.preventDefault();idx=(idx+1)%group.length;show();}
+    else if(e.key==='ArrowLeft'&&group.length>1){e.preventDefault();idx=(idx-1+group.length)%group.length;show();}
+  },true);
 })();
 </script>
 </body>
