@@ -267,6 +267,19 @@ body.presenting .pbar{display:flex}
 .pprog{position:fixed;left:0;top:0;height:3px;background:var(--yellow);z-index:201;display:none;transition:width .25s}
 body.presenting .pprog{display:block}
 
+
+/* examples */
+.egs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.egs > i{font-style:normal;font-size:10px;opacity:.55;margin-right:2px}
+.eg{display:inline-flex;align-items:baseline;gap:6px;border:1.5px solid #000;padding:4px 9px;text-decoration:none;font-size:13px;line-height:1.2;transition:background .15s}
+.eg b{font-weight:700}
+.eg small{font-size:11px;opacity:.6}
+.eg::after{content:"↗";font-weight:800;font-size:11px}
+.eg:hover{background:var(--yellow)}
+.pr-card .egs{margin-top:auto;padding-top:6px}
+.deck-link{display:inline-block;background:#000;color:var(--yellow);text-decoration:none;padding:9px 13px}
+.deck-link:hover{background:var(--yellow);color:#000}
+
 /* thanks */
 .thanks .lockup{font-size:clamp(90px,14vw,230px)}
 
@@ -442,19 +455,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="two">
       <div>
         <h2 class="h rv"><span>What TikTok rewards.</span></h2>
-        <div class="body rv" style="margin-top:28px"><p>We looked at 17 references across Anchor × Auckland FC, Samsung NZ and McDonald’s. None is NRL, AFL or insurance, so we read them for format and tone, not category.</p></div>
+        <div class="body rv" style="margin-top:28px"><p>We looked at 17 of Natalia’s TikToks across Anchor × Auckland FC, Samsung NZ and McDonald’s. None is NRL, AFL or insurance, so we read them for format and tone, not category.</p><p><a class="deck-link mono" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener">See Natalia’s work ↗</a></p></div>
       </div>
       <dl class="series rv">
-        <div><dt class="mono">Lo-fi is the norm</dt><dd>Handheld beats polished.</dd></div>
-        <div><dt class="mono">Short wins</dt><dd>The references average ~13 seconds.</dd></div>
-        <div><dt class="mono">Text hooks do the work</dt><dd>11 of 17 open on a caption: “POV:”, “Me when…”</dd></div>
+        <div><dt class="mono">Lo-fi is the norm</dt><dd>Handheld beats polished.</dd><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>“That one friend who…”</b><small>Samsung NZ</small></a><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>Unpacking the gift bag</b><small>Anchor × Auckland FC</small></a></span></div>
+        <div><dt class="mono">Short wins</dt><dd>The references average ~13 seconds.</dd><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>1 Eat · 2 Sleep · 3 Dunk</b><small>McDonald’s × Globetrotters</small></a><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>“Describe yourself in 9 words”</b><small>Samsung NZ</small></a></span></div>
+        <div><dt class="mono">Text hooks do the work</dt><dd>11 of 17 open on a caption: “POV:”, “Me when…”</dd><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>POV: skill + product, one take</b><small>McDonald’s × Globetrotters</small></a><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#4" target="_blank" rel="noopener"><b>Binge-watching “flow state”</b><small>Samsung NZ</small></a></span></div>
       </dl>
     </div>
     <h3 class="mini-h rv">So a TikTok-first No.1 Fan needs to:</h3>
     <div class="ph-grid principles">
-      <div class="pr-card rv"><h3>Look like TikTok</h3><p>Handheld, vertical, talking to camera. Clipped long-form looks like an ad on arrival.</p></div>
-      <div class="pr-card rv"><h3>Tell a new story, not a shorter one</h3><p>YouTube is the fan talking about the player. TikTok is the fan with the player, live.</p></div>
-      <div class="pr-card rv"><h3>Work for non-fans</h3><p>Families teasing each other need no footy knowledge, and that’s where sport on TikTok is growing.</p></div>
+      <div class="pr-card rv"><h3>Look like TikTok</h3><p>Handheld, vertical, talking to camera. Clipped long-form looks like an ad on arrival.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>“My first real football hero”</b><small>McDonald’s × The Unused Subs</small></a></span></div>
+      <div class="pr-card rv"><h3>Tell a new story, not a shorter one</h3><p>YouTube is the fan talking about the player. TikTok is the fan with the player, live.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>Fans and family are the story</b><small>Anchor × Auckland FC</small></a></span></div>
+      <div class="pr-card rv"><h3>Work for non-fans</h3><p>Families teasing each other need no footy knowledge, and that’s where sport on TikTok is growing.</p><span class="egs"><i class="mono">e.g.</i><a class="eg" href="https://youi-bcm-no1-fan-cam.netlify.app/#3" target="_blank" rel="noopener"><b>Don’t Spill the Milk challenge</b><small>Anchor × Auckland FC</small></a></span></div>
     </div>
   </div>
 </section>
