@@ -485,7 +485,7 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
 .scale-h{font-family:var(--font-body);font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;margin-bottom:12px}
 .scale-track{position:relative;height:14px;background:rgba(255,255,255,.12);margin:0 13px}.scale-fill{position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,232,7,.35),var(--yellow))}
 .scale-track i{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#000;border:4px solid var(--yellow);transform:translate(-50%,-50%)}
-.scale-track i:first-child{left:0}.scale-track i:last-child{left:100%}
+
 .scale.in .scale-fill{animation:scaleGrow 1.1s cubic-bezier(.2,.7,.2,1) both}
 @keyframes scaleGrow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 .scale-l{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:13px;line-height:1.35}
@@ -494,6 +494,16 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
 .scale-l .mid{text-align:center;opacity:.75;align-self:center;max-width:34ch}
 .bud-foot{margin-top:14px;font-size:12px;opacity:.7}
 @media(max-width:900px){.prod-g,.pn-g,.bud-g{grid-template-columns:1fr}.bud-need ul{grid-template-columns:1fr}.scale-l .mid{display:none}}
+.bud-g3{grid-template-columns:repeat(3,1fr)}
+.bud-g3 .bud{padding:20px}
+.bud-g3 .bud-need ul{grid-template-columns:1fr}
+.bud-g3 .bud h3{font-size:clamp(24px,2vw,32px)}
+.scale-l3{position:relative;height:64px;margin:14px 13px 0;font-size:13px;line-height:1.35}
+.scale-l3 div{position:absolute;top:0;transform:translateX(-50%);text-align:center;width:max-content;max-width:30ch}
+.scale-l3 div:first-child{transform:none;text-align:left}
+.scale-l3 div:last-child{transform:translateX(-100%);text-align:right}
+.scale-l3 b{display:block;font-family:var(--font-display);font-weight:600;font-size:clamp(24px,2vw,32px);line-height:1}
+@media(max-width:900px){.bud-g3{grid-template-columns:1fr}.scale-l3{height:auto;display:grid;gap:10px}.scale-l3 div{position:static;transform:none!important;text-align:left!important}}
 </style>
 </head>
 <body>
@@ -842,12 +852,12 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
   <div class="wrap">
     <div class="label mono rv"><span class="tag">04 · Production</span><span>Budget overview</span></div>
     <h2 class="h rv"><span>Budget overview.</span></h2>
-    <p class="bud-intro rv">Recommended options: Ask the No. 1 Fan, alongside other concepts captured to maximise content.</p>
-    <div class="bud-g">
+    <p class="bud-intro rv">Recommended options: Ask the No. 1 Fan on its own, or alongside other concepts captured to maximise content.</p>
+    <div class="bud-g bud-g3"><article class="bud bud-lean rv"><div class="bud-k"><span class="bud-o">Lean option</span><span class="bud-tts">Creating 1 TT per pair</span></div><h3>Ask the No. 1 Fan, <em>on its own</em></h3><div class="bud-cs"><span class="on">Ask the No.1 Fan</span><span class="">Fan Voiceover</span><span class="">Auto-Tune Offcuts</span><span class="">Offcuts</span><span class="">Fan Cam</span><span class="">One Word Challenge</span></div><div class="bud-need"><h4>We will need</h4><ul><li>1 x compact handheld camera</li><li>1 x clip-on mic</li><li>1 x videographer</li><li>1 x social director (doubling as producer)</li><li>Short sessions on each of the 4 shoot days</li><li>Pre-shoot question posts on Youi socials</li></ul></div><div class="bud-t"><div><span>Pre-production</span><span>$2,200</span></div><div><span>Production</span><span>$7,520</span></div><div><span>Post-production</span><span>$7,360</span></div><div class="tot"><span>$17,080</span><small>+ GST, estimated</small></div></div></article>
       <article class="bud rv"><div class="bud-k"><span class="bud-o">Option 1</span><span class="bud-tts">Creating 1–2 TTs per pair</span></div><h3>Ask the No. 1 Fan, <em>mixture of 3 concepts</em></h3><div class="bud-cs"><span class="on">Ask the No.1 Fan</span><span class="on">Fan Voiceover</span><span class="">Auto-Tune Offcuts</span><span class="on">Offcuts</span><span class="">Fan Cam</span><span class="on">One Word Challenge</span></div><div class="bud-need"><h4>We will need</h4><ul><li>1 x motion camera</li><li>2 x mics</li><li>1 x videographer</li><li>1 x social director</li><li>1 x social producer</li><li>4 shoot days (6hr days)</li></ul></div><div class="bud-t"><div><span>Pre-production</span><span>$4,400</span></div><div><span>Production</span><span>$15,620</span></div><div><span>Post-production</span><span>$14,080</span></div><div class="tot"><span>$34,100</span><small>+ GST, estimated</small></div></div></article>
       <article class="bud bud-up rv"><div class="bud-k"><span class="bud-o">Option 2</span><span class="bud-tts">Creating 3–4 TTs per pair</span></div><h3>Ask the No. 1 Fan, <em>mixture of 4 concepts</em></h3><div class="bud-cs"><span class="on">Ask the No.1 Fan</span><span class="on">Fan Voiceover</span><span class="on">Auto-Tune Offcuts</span><span class="on">Offcuts</span><span class="on">Fan Cam</span><span class="">One Word Challenge</span></div><div class="bud-need"><h4>We will need</h4><ul><li>1 x motion camera</li><li>2 x mics</li><li>2 x body cams</li><li>Auto-tune mic</li><li>1 x videographer + assist</li><li>2 x social directors</li><li>1 x social producer</li><li>4 full shoot days (8hr days)</li></ul></div><div class="bud-t"><div><span>Pre-production</span><span>$7,200</span></div><div><span>Production</span><span>$28,060</span></div><div><span>Post-production</span><span>$31,200</span></div><div class="tot"><span>$66,460</span><small>+ GST, estimated</small></div></div></article>
     </div>
-    <div class="scale rv"><div class="scale-h">Sliding cost scale</div><div class="scale-track"><span class="scale-fill"></span><i></i><i></i></div><div class="scale-l"><div><b>$34,100</b>Option 1 · 3 concepts · 1–2 TTs per pair</div><div class="mid">Scale up or down between the two by adding concepts and TTs per pair</div><div><b>$66,460</b>Option 2 · 4 concepts · 3–4 TTs per pair</div></div></div>
+    <div class="scale rv"><div class="scale-h">Sliding cost scale</div><div class="scale-track"><span class="scale-fill"></span><i style="left:0"></i><i style="left:34.5%"></i><i style="left:100%"></i></div><div class="scale-l3"><div style="left:0"><b>$17,080</b>Lean · Ask the No.1 Fan only · 1 TT per pair</div><div style="left:34.5%"><b>$34,100</b>Option 1 · 3 concepts · 1–2 TTs per pair</div><div style="left:100%"><b>$66,460</b>Option 2 · 4 concepts · 3–4 TTs per pair</div></div></div>
     <p class="bud-foot rv">All figures are estimates and exclude GST. Travel days, flights and accommodation are not included.</p>
   </div>
 </section>
