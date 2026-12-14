@@ -930,7 +930,7 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
   </div>
 </section>
 
-<script>if(/[?&]client(=|&|$)/.test(location.search)){document.querySelectorAll('section.internal').forEach(function(e){e.remove();});}</script>
+<script>if(!/[?&]internal(=|&|$)/.test(location.search)){document.querySelectorAll('section.internal').forEach(function(e){e.remove();});}</script>
 
 <section id="thanks" class="dark thanks">
   <div class="wrap">
