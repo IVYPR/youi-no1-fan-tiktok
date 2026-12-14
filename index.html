@@ -440,6 +440,60 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
 .lt-g4 .lt-tx h3{font-size:clamp(20px,1.6vw,26px)}
 @media(max-width:900px){.lt-g,.lt-g4{grid-template-columns:1fr}}
 .lt-f{display:flex;flex-direction:column;gap:5px;width:96px}.lt-f .lt-th{width:96px}.lt-f figcaption{font-size:10px;line-height:1.25;color:var(--yellow);letter-spacing:.02em}
+
+/* Round 2: production + budget */
+.ix-chip.ix-hero{border-color:var(--yellow);position:relative}
+.ix-hero .hero-tag{position:absolute;top:14px;right:14px}
+.hero-tag{display:inline-block;font-family:var(--font-body);font-weight:800;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--yellow);color:#000;padding:4px 8px;line-height:1.2;vertical-align:middle}
+.prod-s .h .hero-tag{font-size:13px;margin-left:14px;transform:translateY(-.4em)}
+.prod-g{display:grid;grid-template-columns:1fr 1.45fr;gap:clamp(24px,4.5vw,72px);margin-top:clamp(28px,4.5vh,48px);align-items:start}
+.prod-col{border-top:3px solid currentColor;padding-top:18px}
+.prod-col h3{font-family:var(--font-body);font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+.prod-col ul{list-style:none;display:grid;gap:12px;margin:0;padding:0}
+.prod-col li{position:relative;padding-left:24px;font-size:var(--t-body);line-height:1.45}
+.prod-col li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--yellow);outline:1.5px solid #000}
+.prod-col li ul{margin-top:10px;gap:8px}
+.prod-col li li{font-size:.9em;padding-left:20px}
+.prod-col li li::before{width:7px;height:7px;background:transparent;outline:1.5px solid currentColor;top:.55em}
+.prod-col li b{font-weight:800}
+.pn-g{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,64px);margin-top:clamp(26px,4vh,44px);align-items:start}
+.pn-copy{display:grid;gap:16px;font-size:var(--t-body);line-height:1.5}
+.pn-copy p:first-child{font-size:clamp(19px,1.6vw,24px);line-height:1.35;font-family:var(--font-editorial);font-style:italic}
+.pn-list{display:grid;gap:10px}
+.pn-list .ins{padding:16px 18px;gap:6px}
+.pn-list .ins h3{font-size:clamp(22px,1.8vw,28px)}
+.bud-intro{font-family:var(--font-editorial);font-style:italic;font-size:var(--t-sub);line-height:1.3;max-width:40ch;margin-top:18px}
+.bud-g{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(22px,3.5vh,36px)}
+.bud{border:2px solid rgba(255,255,255,.85);padding:22px 24px;display:flex;flex-direction:column;gap:14px}
+.bud.bud-up{border-color:var(--yellow)}
+.bud-k{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bud h3{font-family:var(--font-display);font-weight:600;text-transform:uppercase;font-size:clamp(28px,2.4vw,38px);line-height:.95}
+.bud h3 em{font-style:normal;color:var(--yellow)}
+.bud-o{background:var(--yellow);color:#000;font-family:var(--font-body);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px}
+.bud-tts{font-family:var(--font-body);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow)}
+.bud-cs{display:flex;flex-wrap:wrap;gap:6px}
+.bud-cs span{border:1.5px solid rgba(255,255,255,.6);padding:4px 9px;font-size:13px;font-weight:700}
+.bud-cs span.on{background:var(--yellow);border-color:var(--yellow);color:#000}
+.bud-need h4{font-family:var(--font-body);font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;margin-bottom:8px}
+.bud-need ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-size:14px;line-height:1.4}
+.bud-need li::before{content:"— ";color:var(--yellow)}
+.bud-t{margin-top:auto;border-top:1px solid rgba(255,255,255,.3);padding-top:10px;display:grid;gap:4px;font-size:14px}
+.bud-t div{display:flex;justify-content:space-between;gap:12px}
+.bud-t .tot{font-family:var(--font-display);font-weight:600;font-size:clamp(30px,2.6vw,42px);text-transform:uppercase;line-height:1;margin-top:6px;color:var(--yellow)}
+.bud-t .tot small{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.06em;color:#fff;opacity:.8;align-self:flex-end;margin-bottom:4px}
+.scale{margin-top:clamp(20px,3vh,32px)}
+.scale-h{font-family:var(--font-body);font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;margin-bottom:12px}
+.scale-track{position:relative;height:14px;background:rgba(255,255,255,.12);margin:0 13px}.scale-fill{position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,232,7,.35),var(--yellow))}
+.scale-track i{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:#000;border:4px solid var(--yellow);transform:translate(-50%,-50%)}
+.scale-track i:first-child{left:0}.scale-track i:last-child{left:100%}
+.scale.in .scale-fill{animation:scaleGrow 1.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes scaleGrow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.scale-l{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:13px;line-height:1.35}
+.scale-l div:last-child{text-align:right}
+.scale-l b{display:block;font-family:var(--font-display);font-weight:600;font-size:clamp(24px,2vw,32px);line-height:1}
+.scale-l .mid{text-align:center;opacity:.75;align-self:center;max-width:34ch}
+.bud-foot{margin-top:14px;font-size:12px;opacity:.7}
+@media(max-width:900px){.prod-g,.pn-g,.bud-g{grid-template-columns:1fr}.bud-need ul{grid-template-columns:1fr}.scale-l .mid{display:none}}
 </style>
 </head>
 <body>
@@ -451,6 +505,7 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
             <a href="#recap" class="keep">The brief</a>
       <a href="#channel-insights">Channel insights</a>
       <a href="#ideas" class="keep">The ideas</a>
+      <a href="#production">Production</a>
       <button type="button" class="present-btn" id="presentbtn">Present</button>
     </div>
   </div>
@@ -630,49 +685,37 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
 <section id="ideas" class="dark ideas-intro">
   <div class="wrap">
     <div class="label mono rv"><span class="tag">03 · The ideas</span></div>
-    <h2 class="big rv" style="color:#fff">Some <span style="color:var(--yellow)">initial ideas.</span></h2>
-    <div class="ix rv" role="navigation" aria-label="Ideas index"><a href="#idea-fan-cam" class="ix-chip"><b>01</b><span>Fan Cam</span></a><a href="#idea-fan-bot" class="ix-chip"><b>02</b><span>Fan Bot</span></a><a href="#idea-offcuts" class="ix-chip"><b>03</b><span>Offcuts</span></a><a href="#idea-one-word-challenge" class="ix-chip"><b>04</b><span>One Word Challenge</span></a><a href="#idea-lip-sync-tribute" class="ix-chip"><b>05</b><span>No.1 Fan Tribute</span></a><a href="#idea-fan-voiceover" class="ix-chip"><b>06</b><span>Fan Voiceover</span></a><a href="#idea-auto-tune-offcuts" class="ix-chip"><b>07</b><span>Auto-Tune Offcuts</span></a><a href="#idea-ask-the-no1-fan" class="ix-chip"><b>08</b><span>Ask the No.1 Fan</span></a><a href="#idea-teach-me-in-30" class="ix-chip"><b>09</b><span>Teach Me in 30</span></a></div>
+    <h2 class="big rv" style="color:#fff">Shortlisted <span style="color:var(--yellow)">ideas.</span></h2>
+    <div class="ix rv" role="navigation" aria-label="Ideas index"><a href="#idea-ask-the-no1-fan" class="ix-chip ix-hero"><span class="hero-tag">Hero</span><b>01</b><span>Ask the No.1 Fan</span></a><a href="#idea-fan-voiceover" class="ix-chip"><b>02</b><span>Fan Voiceover</span></a><a href="#idea-auto-tune-offcuts" class="ix-chip"><b>03</b><span>Auto-Tune Offcuts</span></a><a href="#idea-offcuts" class="ix-chip"><b>04</b><span>Offcuts</span></a><a href="#idea-fan-cam" class="ix-chip"><b>05</b><span>Fan Cam</span></a><a href="#idea-one-word-challenge" class="ix-chip"><b>06</b><span>One Word Challenge</span></a></div>
   </div>
 </section>
 
 <section id="ideas-list" class="ideas-list">
   <div class="wrap">
-    <article class="idea-row rv" id="idea-fan-cam">
-      <div class="idea-head"><span class="idea-n">01</span><h3>Fan Cam</h3><p class="idea-k">The day through the player’s eyes.</p><p class="idea-film"><span class="mono">How we film it</span>Small chest cam on the player during the existing No.1 Fan shoot day. No additional time. Best suited for talent happy to be mic’d up all day.</p></div>
-      <div class="idea-body"><p>On the No.1 Fan shoot day, we clip a small camera to the player’s chest and see the day through their eyes. Their best mate spots them walking onto set, has a crack at what they’re wearing, then pulls them in for a hug.</p><p>Later, when the mate starts telling a story in the interview, the player turns towards them and we catch the grin that says they’re about to give something away. The fan is the one we see. The player is the voice we hear just behind the camera.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=YGB8wuDGiWk" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/YGB8wuDGiWk?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="Brisbane Heat’s helmet cam for the player’s-eye view" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/YGB8wuDGiWk/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>Brisbane Heat’s helmet cam for the player’s-eye view</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@soccerpovheadcam/video/7621252025594039584" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7621252025594039584?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@soccerpovheadcam POV head cam" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@soccerpovheadcam POV head cam</span></span></a><button type="button" class="ref ref-cl" data-lb="assets/clips/spin-the-camera.mp4" data-lb-type="video" data-lb-title="Spin the camera: a 360 camera on shoot day" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/spin-the-camera.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Spin the camera: a 360 camera on shoot day</span></span></button></div>
-    </article><article class="idea-row rv" id="idea-fan-bot">
-      <div class="idea-head"><span class="idea-n">02</span><h3>Fan Bot</h3><p class="idea-k">The red-carpet slow-mo treatment.</p><p class="idea-film"><span class="mono">How we film it</span>Slow-mo rig set up on set and shot in a filming break. Best suited for an energetic, physical pair.</p></div>
-      <div class="idea-body"><p>Give the player and their No.1 Fan the red-carpet slow-mo treatment. Put a footy in the hands of two best mates and ask, “Show us the kick.”</p><p>We hear them negotiate who kicks and who marks, then the camera sweeps around the pair in slow motion. Cut back to full speed for their verdict.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@colewalliser/video/7533694788411952415" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7533694788411952415?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@colewalliser with Rita Ora and Taika Waititi, a couple doing it together" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@colewalliser with Rita Ora and Taika Waititi, a couple doing it together</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@colewalliser/video/7477654644299238686" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7477654644299238686?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@colewalliser slow-mo reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@colewalliser slow-mo reference</span></span></a></div>
-    </article><article class="idea-row rv" id="idea-offcuts">
-      <div class="idea-head"><span class="idea-n">03</span><h3>Offcuts</h3><p class="idea-k">The moments in between.</p><p class="idea-film"><span class="mono">How we film it</span>Cut from existing interview footage. No additional time from talent.</p></div>
-      <div class="idea-body"><p>The best bits often happen between the takes. The fumbled lines, the side-eye, the laugh they can’t hold in, or the little habit a player or fan repeats without noticing.</p><p>We collect those imperfect moments across the shoot and stitch them together later into one quick, very human edit.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@tennis.legend/video/7316163467042442529" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7316163467042442529?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@tennis.legend: Federer and Nadal can’t stop laughing filming a promo" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@tennis.legend: Federer and Nadal can’t stop laughing filming a promo</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@misskimberlyclark/video/7069217525787151658" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7069217525787151658?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@misskimberlyclark supercut reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@misskimberlyclark supercut reference</span></span></a></div>
-    </article><article class="idea-row rv" id="idea-one-word-challenge">
-      <div class="idea-head"><span class="idea-n">04</span><h3>One Word Challenge</h3><p class="idea-k">One true story, one word at a time.</p><p class="idea-film"><span class="mono">How we film it</span>Shot on the interview set straight after the interview. Best suited for a quick-witted pair.</p></div>
-      <div class="idea-body"><p>Ask the player and fan to tell a true story they share, taking turns to say one word each. Give them something specific, like “Tell us about the time you drove to the wrong oval.”</p><p>Keep both faces in shot. Half the fun is watching Dad realise which detail his daughter is about to add.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@shootimpro/video/7304382355169463584" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7304382355169463584?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@shootimpro one word story" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@shootimpro one word story</span></span></a></div>
-    </article><article class="idea-row rv" id="idea-lip-sync-tribute">
-      <div class="idea-head"><span class="idea-n">05</span><h3>No.1 Fan Tribute</h3><p class="idea-k">Their song, lip synced together.</p><p class="idea-film"><span class="mono">How we film it</span>Shot on a phone in a filming break. Best suited for a playful pair who’ll lean in.</p></div>
-      <div class="idea-body"><p>The player and their No.1 Fan pick the song that best describes their relationship, then lip sync it together, side by side, straight to camera.</p><p>It’s a No.1 Fan tribute in TikTok’s own language. The song choice says as much as the performance, and the outtakes are half the fun.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@jimsongbok/video/7707969663476550934" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7707969663476550934?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@jimsongbok couple lip sync" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@jimsongbok couple lip sync</span></span></a></div>
+    <article class="idea-row rv" id="idea-ask-the-no1-fan">
+      <div class="idea-head"><span class="idea-n">01</span><h3>Ask the No.1 Fan <span class="hero-tag">Hero</span></h3><p class="idea-k">Youi’s audience asks. The fan answers.</p></div>
+      <div class="idea-body"><p>We gather questions about the player from Youi’s audience in comments and DMs, then pre-load them for the No.1 Fan. The fan reads each one out and answers on camera: “What’s he like at Christmas?” “Who cries more after a loss?”</p><p>It needs no time from the player. Each answer posts as a reply to the comment that asked it, so the series keeps feeding itself.</p></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=Q5M4KQ1EU-I" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/Q5M4KQ1EU-I?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="WIRED Autocomplete: Jennifer Lawrence &amp; Chris Pratt answer the web’s most-searched questions" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/Q5M4KQ1EU-I/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>WIRED Autocomplete: Jennifer Lawrence &amp; Chris Pratt answer the web’s most-searched questions</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@brianna/video/7361117608206208299" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7361117608206208299?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="A famous person’s mum talks about her son while viewers guess who he is" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>A famous person’s mum talks about her son while viewers guess who he is</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@espn/video/7451659825227844894" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7451659825227844894?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="Kyren Williams’ mum backing her son" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>Kyren Williams’ mum backing her son</span></span></a></div>
     </article><article class="idea-row rv" id="idea-fan-voiceover">
-      <div class="idea-head"><span class="idea-n">06</span><h3>Fan Voiceover</h3><p class="idea-k">The fan voices the player’s inner monologue.</p><p class="idea-film"><span class="mono">How we film it</span>Fan only. They watch the clip back on the shoot day and record the voiceover on the spot. No extra time from the player.</p></div>
+      <div class="idea-head"><span class="idea-n">02</span><h3>Fan Voiceover</h3><p class="idea-k">The fan voices the player’s inner monologue.</p></div>
       <div class="idea-body"><p>The fan watches a piece of game footage with close-ups of the player. Then they either narrate a quick 30-second inner monologue as the player, or call the clip with their own commentary.</p><p>Picture a mum voicing her son lining up a shot at goal: “Don’t look at the crowd. Don’t look at Mum. … Okay, I looked at Mum.”</p></div>
       <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@trevimoran/video/7651403841979698463" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7651403841979698463?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@trevimoran voiceover reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@trevimoran voiceover reference</span></span></a></div>
     </article><article class="idea-row rv" id="idea-auto-tune-offcuts">
-      <div class="idea-head"><span class="idea-n">07</span><h3>Auto-Tune Offcuts</h3><p class="idea-k">Any line can become a chorus.</p><p class="idea-film"><span class="mono">How we film it</span>An auto-tune mic set up in the studio for the whole shoot day. Players and fans step up between set-ups.</p></div>
+      <div class="idea-head"><span class="idea-n">03</span><h3>Auto-Tune Offcuts</h3><p class="idea-k">Any line can become a chorus.</p></div>
       <div class="idea-body"><p>We set up an auto-tune mic in the studio for the whole shoot day. Between takes, players and fans step up and repeat a line from their interview into it, whether it’s a catchphrase, a big claim or a cheeky dig.</p><p>It works with any part of the interview. We cut the best ones together with a beat, so a throwaway sentence turns into a chorus.</p></div>
       <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@morganjay/video/7406332350528884011" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7406332350528884011?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@morganjay auto-tune reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@morganjay auto-tune reference</span></span></a></div>
-    </article><article class="idea-row rv" id="idea-ask-the-no1-fan">
-      <div class="idea-head"><span class="idea-n">08</span><h3>Ask the No.1 Fan</h3><p class="idea-k">Youi’s audience asks. The fan answers.</p><p class="idea-film"><span class="mono">How we film it</span>Fan only. Shot while they’re in the makeup chair, so no additional time. Best suited for a chatty fan.</p></div>
-      <div class="idea-body"><p>We gather questions about the player from Youi’s audience in comments and DMs, then pre-load them for the No.1 Fan. The fan reads each one out and answers on camera: “What’s he like at Christmas?” “Who cries more after a loss?”</p><p>It needs no time from the player. Each answer posts as a reply to the comment that asked it, so the series keeps feeding itself.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=Q5M4KQ1EU-I" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/Q5M4KQ1EU-I?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="WIRED Autocomplete: Jennifer Lawrence &amp; Chris Pratt answer the web’s most-searched questions" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/Q5M4KQ1EU-I/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>WIRED Autocomplete: Jennifer Lawrence &amp; Chris Pratt answer the web’s most-searched questions</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@brianna/video/7361117608206208299" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7361117608206208299?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="A famous person’s mum talks about her son while viewers guess who he is" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>A famous person’s mum talks about her son while viewers guess who he is</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@espn/video/7451659825227844894" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7451659825227844894?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="Kyren Williams’ mum backing her son" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>Kyren Williams’ mum backing her son</span></span></a></div>
-    </article><article class="idea-row rv" id="idea-teach-me-in-30">
-      <div class="idea-head"><span class="idea-n">09</span><h3>Teach Me in 30</h3><p class="idea-k">A head-to-head challenge. Thirty seconds each.</p><p class="idea-film"><span class="mono">How we film it</span>Shot outdoors or at training in a filming break. Best suited for a competitive pair.</p></div>
-      <div class="idea-body"><p>The player has 30 seconds to teach the No.1 Fan their signature move, then the fan gets one attempt.</p><p>Then they swap. The fan teaches the player their own party trick: a dance, a sideline chant, a family recipe flip. The best bit is watching each of them be worse at the other’s skill.</p></div>
-      <div class="idea-refs"><span class="mono refs-k">References</span><button type="button" class="ref ref-cl" data-lb="assets/clips/ref-4.mp4" data-lb-type="video" data-lb-title="POV: skill + product, one take" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/ref-4.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>POV: skill + product, one take</span></span></button><a class="ref ref-tt" href="https://www.tiktok.com/@keepingupwithroger_/video/7698555335644155167" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7698555335644155167?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@keepingupwithroger_" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@keepingupwithroger_</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@houseofhighlights/video/7531408166945344823" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7531408166945344823?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="Mum and son training football together" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>Mum and son training football together</span></span></a></div>
+    </article><article class="idea-row rv" id="idea-offcuts">
+      <div class="idea-head"><span class="idea-n">04</span><h3>Offcuts</h3><p class="idea-k">The moments in between.</p></div>
+      <div class="idea-body"><p>The best bits often happen between the takes. The fumbled lines, the side-eye, the laugh they can’t hold in, or the little habit a player or fan repeats without noticing.</p><p>We collect those imperfect moments across the shoot and stitch them together later into one quick, very human edit.</p></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@tennis.legend/video/7316163467042442529" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7316163467042442529?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@tennis.legend: Federer and Nadal can’t stop laughing filming a promo" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@tennis.legend: Federer and Nadal can’t stop laughing filming a promo</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@misskimberlyclark/video/7069217525787151658" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7069217525787151658?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@misskimberlyclark supercut reference" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@misskimberlyclark supercut reference</span></span></a></div>
+    </article><article class="idea-row rv" id="idea-fan-cam">
+      <div class="idea-head"><span class="idea-n">05</span><h3>Fan Cam</h3><p class="idea-k">The day through the player’s eyes.</p></div>
+      <div class="idea-body"><p>On the No.1 Fan shoot day, we clip a small camera to the player’s chest and see the day through their eyes. Their best mate spots them walking onto set, has a crack at what they’re wearing, then pulls them in for a hug.</p><p>Later, when the mate starts telling a story in the interview, the player turns towards them and we catch the grin that says they’re about to give something away. The fan is the one we see. The player is the voice we hear just behind the camera.</p></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-yt" href="https://www.youtube.com/watch?v=YGB8wuDGiWk" target="_blank" rel="noopener" data-lb="https://www.youtube-nocookie.com/embed/YGB8wuDGiWk?autoplay=1&rel=0&playsinline=1" data-lb-type="yt" data-lb-title="Brisbane Heat’s helmet cam for the player’s-eye view" data-lb-sub="YouTube"><span class="ref-th" style="background-image:url(https://i.ytimg.com/vi/YGB8wuDGiWk/hqdefault.jpg)"></span><span class="ref-tx"><i class="mono">YouTube</i><span>Brisbane Heat’s helmet cam for the player’s-eye view</span></span></a><a class="ref ref-tt" href="https://www.tiktok.com/@soccerpovheadcam/video/7621252025594039584" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7621252025594039584?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@soccerpovheadcam POV head cam" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@soccerpovheadcam POV head cam</span></span></a><button type="button" class="ref ref-cl" data-lb="assets/clips/spin-the-camera.mp4" data-lb-type="video" data-lb-title="Spin the camera: a 360 camera on shoot day" data-lb-sub=""><span class="ref-th" style="background-image:url(assets/clips/spin-the-camera.jpg)"></span><span class="ref-tx"><i class="mono">Clip</i><span>Spin the camera: a 360 camera on shoot day</span></span></button></div>
+    </article><article class="idea-row rv" id="idea-one-word-challenge">
+      <div class="idea-head"><span class="idea-n">06</span><h3>One Word Challenge</h3><p class="idea-k">One true story, one word at a time.</p></div>
+      <div class="idea-body"><p>Ask the player and fan to tell a true story they share, taking turns to say one word each. Give them something specific, like “Tell us about the time you drove to the wrong oval.”</p><p>Keep both faces in shot. Half the fun is watching Dad realise which detail his daughter is about to add.</p></div>
+      <div class="idea-refs"><span class="mono refs-k">References</span><a class="ref ref-tt" href="https://www.tiktok.com/@shootimpro/video/7304382355169463584" target="_blank" rel="noopener" data-lb="https://www.tiktok.com/player/v1/7304382355169463584?autoplay=1&music_info=1&description=1" data-lb-type="tt" data-lb-title="@shootimpro one word story" data-lb-sub="TikTok"><span class="ref-th ref-th-tt"><b class="mono">TikTok</b></span><span class="ref-tx"><i class="mono">TikTok</i><span>@shootimpro one word story</span></span></a></div>
     </article>
   <div class="hooks" id="hooks">
       <div class="label mono rv"><span class="tag">03 · The ideas</span><span>Filming and editing</span></div>
@@ -680,6 +723,105 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
       <div class="body rv"><p>The goal is content that’s interesting to watch, with shots varied enough to keep the algorithm happy. These examples show each technique clearly. We’d shoot them in a style that suits the channel: casual, handheld and a little unpolished, so it keeps the lo-fi feel.</p></div>
       <ol class="hook-list"><li class="rv hk" data-lb="assets/clips/3d-black-bar.mp4" data-lb-type="video" data-lb-title="“3D black bar” effect" data-lb-sub="Hook 01" style="background-image:url(assets/clips/3d-black-bar.jpg)"><b>01</b><span>“3D black bar” effect<small class="hk-lofi">Raw footage, overlay added in the edit</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-item-pull.mp4" data-lb-type="video" data-lb-title="Item pull" data-lb-sub="Hook 02" style="background-image:url(assets/clips/hook-item-pull.jpg)"><b>02</b><span>Item pull<small class="hk-lofi">Simple static frame, one take</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-close-up-fish-eye.mp4" data-lb-type="video" data-lb-title="Close-up / fish-eye" data-lb-sub="Hook 03" style="background-image:url(assets/clips/hook-close-up-fish-eye.jpg)"><b>03</b><span>Close-up / fish-eye<small class="hk-lofi">Small clip-on fisheye, kept casual</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-fly-on-the-wall.mp4" data-lb-type="video" data-lb-title="Fly on the wall" data-lb-sub="Hook 04" style="background-image:url(assets/clips/hook-fly-on-the-wall.jpg)"><b>04</b><span>Fly on the wall<small class="hk-lofi">Camera tucked in the corner of the room</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-pov.mp4" data-lb-type="video" data-lb-title="POV" data-lb-sub="Hook 05" style="background-image:url(assets/clips/hook-pov.jpg)"><b>05</b><span>POV<small class="hk-lofi">Handheld or body-mounted, unpolished</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-walk-jump-in.mp4" data-lb-type="video" data-lb-title="Walk / jump in" data-lb-sub="Hook 06" style="background-image:url(assets/clips/hook-walk-jump-in.jpg)"><b>06</b><span>Walk / jump in<small class="hk-lofi">Handheld, one take</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-super-slow-mo.mp4" data-lb-type="video" data-lb-title="Super slow-mo" data-lb-sub="Hook 07" style="background-image:url(assets/clips/hook-super-slow-mo.jpg)"><b>07</b><span>Super slow-mo<small class="hk-lofi">Quick slow-mo, no big setup</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-collage.mp4" data-lb-type="video" data-lb-title="Collage" data-lb-sub="Hook 08" style="background-image:url(assets/clips/hook-collage.jpg)"><b>08</b><span>Collage<small class="hk-lofi">Simple split-screen, built in the edit</small></span><i class="play" aria-hidden="true"></i></li><li class="rv hk" data-lb="assets/clips/hook-pov-dolly-1.mp4" data-lb-type="video" data-lb-title="POV dolly" data-lb-sub="Hook 09" style="background-image:url(assets/clips/hook-pov-dolly-1.jpg)"><b>09</b><span>POV dolly<small class="hk-lofi">Walk the camera in, handheld</small></span><i class="play" aria-hidden="true"></i><span class="hk-more mono" data-lb="assets/clips/hook-pov-dolly-2.mp4" data-lb-type="video" data-lb-title="POV dolly (2)" data-lb-sub="Hook">+1 clip</span></li><li class="rv hk" data-lb="assets/clips/hook-pov-angles.mp4" data-lb-type="video" data-lb-title="POV angles" data-lb-sub="Hook 10" style="background-image:url(assets/clips/hook-pov-angles.jpg)"><b>10</b><span>POV angles<small class="hk-lofi">Camera placed low on the ground</small></span><i class="play" aria-hidden="true"></i></li></ol>
     </div>
+  </div>
+</section>
+
+<section id="production" class="dark divider">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04</span></div>
+    <h2 class="lockup rv"><span class="punch">Production.</span></h2>
+    <p class="div-sub rv">How we’d bring each idea to life</p>
+  </div>
+</section>
+
+<section id="prod-ask" class="prod-s">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Idea 01</span><span class="hero-tag">Hero</span></div>
+    <h2 class="h rv"><span>Ask the No.1 Fan</span></h2>
+    <div class="prod-g">
+      <div class="prod-col rv"><h3>Why it works</h3><ul><li>Keeps the fan at the centre</li><li>Flexible depending on the talent</li><li>Low-touch on production day</li><li>Strong opportunity for community engagement pre-shoot to seed the idea</li></ul></div>
+      <div class="prod-col rv"><h3>How it works: filming &amp; post-production</h3><ul><li>Questions asked on Youi socials to gather interesting crowd-sourced questions for each player / fan. This forms 1–2 posts ahead of the series per player (perhaps introducing them as this year’s fan / player duos).</li><li>Questions collated ahead of time and provided to the fan, with some initial thought starters to think through.</li><li>Two shoot options on the day (rapid-fire questions):<ul><li>In the makeup chair, pre-interview</li><li>Post-interview, whilst still in the filming chair, as a short, sharp follow-up</li></ul></li><li>Simple shooting on a compact handheld camera, framed vertically (9:16), with a clip-on mic for the fan. It might be easiest to shoot on the main camera taken off the tripod (if the best time to shoot it is post-interview).</li><li><b>Editing:</b> one question per video, kept under 30 seconds, with the question shown on screen as a comment-reply sticker.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="prod-voiceover" class="prod-s">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Idea 02</span></div>
+    <h2 class="h rv"><span>Fan Voiceover</span></h2>
+    <div class="prod-g">
+      <div class="prod-col rv"><h3>Why it works</h3><ul><li>Fan-led, with no extra time needed from the player</li><li>Uses footage that’s already approved, so it’s simple to produce</li><li>Funny and relatable for non-fans too</li></ul></div>
+      <div class="prod-col rv"><h3>How it works: filming &amp; post-production</h3><ul><li>We pick 1–2 game clips per player with good close-ups.</li><li>On the shoot day, the fan watches each clip back and records an inner monologue or their own commentary on the spot.</li><li>Simple shooting on a compact handheld camera, framed vertically (9:16), with a clip-on mic for the fan. A couple of shots of the fan watching the footage for b-roll, laughing etc.</li><li><b>Editing:</b> game footage plus the fan’s voiceover and captions, with a small picture-in-picture of the fan. 1–2 cut-downs per fan.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="prod-autotune" class="prod-s">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Idea 03</span></div>
+    <h2 class="h rv"><span>Auto-Tune Offcuts</span></h2>
+    <div class="prod-g">
+      <div class="prod-col rv"><h3>Why it works</h3><ul><li>Turns throwaway lines into a shareable, trend-native format</li><li>Works for any talent and any part of the interview</li><li>Low-touch, because players and fans step up between set-ups</li></ul></div>
+      <div class="prod-col rv"><h3>How it works: filming &amp; post-production</h3><ul><li>An auto-tune mic is set up in the studio for the whole shoot day.</li><li>Talent repeat a catchphrase, a big claim or something funny from their interview.</li><li>We watch each interview, catch the best lines and get them to re-say the line into the mic, with a handheld camera to the side of the locked-off camera capturing it. It might work well to get the fan to deliver the auto-tuned line into the main locked-off camera too, for a funny / dramatic effect cut with the side-profile / BTS look.</li><li><b>Editing:</b> one hilarious auto-tune sentence per fan.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="prod-offcuts" class="prod-s">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Idea 04</span></div>
+    <h2 class="h rv"><span>Offcuts</span></h2>
+    <div class="prod-g">
+      <div class="prod-col rv"><h3>Why it works</h3><ul><li>Needs no additional talent time</li><li>Shows the most human, unscripted side of players and fans</li><li>Native to TikTok’s “behind the scenes” appetite</li></ul></div>
+      <div class="prod-col rv"><h3>How it works: filming &amp; post-production</h3><ul><li>We keep cameras rolling between takes on the existing shoot.</li><li>We mark any funny moments we catch.</li><li><b>Editing:</b> a straightforward mash-up of locked-off footage and sound, with supers, captions and stickers.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="prod-fancam" class="prod-s">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Idea 05</span></div>
+    <h2 class="h rv"><span>Fan Cam</span></h2>
+    <div class="prod-g">
+      <div class="prod-col rv"><h3>Why it works</h3><ul><li>An intimate BTS edit of the day from the fan’s and the player’s unique perspective</li><li>Captures genuine moments</li><li>Needs no additional time</li></ul></div>
+      <div class="prod-col rv"><h3>How it works: filming &amp; post-production</h3><ul><li>A small chest cam is clipped to the player and the fan for the whole shoot day. We check and adjust its angle a couple of times throughout the shoot.</li><li><b>Editing:</b> we pull the best reactions (the arrival, the hug, a funny moment in the interview) into a POV edit with a 9:16 crop and captions. 1–2 cut-downs per player.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="prod-oneword" class="prod-s">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Idea 06</span></div>
+    <h2 class="h rv"><span>One Word Challenge</span></h2>
+    <div class="prod-g">
+      <div class="prod-col rv"><h3>Why it works</h3><ul><li>Funny and entertaining, and shows the real chemistry between the pair</li><li>Reveals a true story in a playful way</li><li>A simple, repeatable format across every duo</li></ul></div>
+      <div class="prod-col rv"><h3>How it works: filming &amp; post-production</h3><ul><li>Shot on the interview set straight after the interview, with both faces in a vertical two-shot.</li><li>We brief one specific shared story per pair ahead of time (e.g. “the time you drove to the wrong oval”).</li><li><b>Editing:</b> a few options here. We could stay on the same shot the entire time and lean into the awkwardness, or start with a two-shot and then cut between player and fan to highlight the funny moments. For the really entertaining ones, we could edit slightly longer than 30 seconds if they’re holding attention. Captions on screen.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="production-notes" class="dark">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Production notes</span></div>
+    <h2 class="h rv"><span>Production notes.</span></h2>
+    <div class="pn-g">
+      <div class="pn-copy rv"><p>We recommend shooting on a mix of cameras, rather than just an iPhone, to give us as much control as possible on an already-crowded shoot day. We can still create the lo-fi look and feel we need for TikTok, but it means we can punch in and reframe in the edit, capture clean, reliable audio, and run several elements at once without slowing down the main shoot.</p><p>The benefit of a professional handheld camera is the ability to retain the spontaneity of social content while having greater control over the viewing experience.</p><p>We can achieve a very native TikTok aesthetic using a handheld motion camera. Much of what makes content feel authentic to the platform comes down to the camera behaviour, proximity to talent, spontaneity of the interactions and the rhythm of the edit. Shooting handheld gives us the freedom to embrace those conventions, while retaining greater creative flexibility in post. We’d be very conscious of avoiding an overly cinematic or commercial finish.</p></div>
+      <div class="pn-list"><article class="ins rv"><span class="n">01</span><h3>More immersive footage</h3><p>Wider lenses and close-proximity shooting can create a sense of being in the action.</p></article><article class="ins rv"><span class="n">02</span><h3>More dynamic edits</h3><p>Greater flexibility for punch-ins, reaction shots, speed ramps and reframing, which are particularly useful for TikTok’s editing conventions.</p></article><article class="ins rv"><span class="n">03</span><h3>Better performance in unpredictable environments</h3><p>Particularly when capturing live sport, crowds, movement and changing light.</p></article><article class="ins rv"><span class="n">04</span><h3>Greater control over the aesthetic</h3><p>We can deliberately dial back the polish in post while retaining detail and clarity.</p></article><article class="ins rv"><span class="n">05</span><h3>More mileage from a single shoot</h3><p>Greater flexibility to create multiple edits, hooks and content variations.</p></article></div>
+    </div>
+  </div>
+</section>
+
+<section id="budget" class="dark">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag">04 · Production</span><span>Budget overview</span></div>
+    <h2 class="h rv"><span>Budget overview.</span></h2>
+    <p class="bud-intro rv">Recommended options: Ask the No. 1 Fan, alongside other concepts captured to maximise content.</p>
+    <div class="bud-g">
+      <article class="bud rv"><div class="bud-k"><span class="bud-o">Option 1</span><span class="bud-tts">Creating 1–2 TTs per pair</span></div><h3>Ask the No. 1 Fan, <em>mixture of 3 concepts</em></h3><div class="bud-cs"><span class="on">Ask the No.1 Fan</span><span class="on">Fan Voiceover</span><span class="">Auto-Tune Offcuts</span><span class="on">Offcuts</span><span class="">Fan Cam</span><span class="on">One Word Challenge</span></div><div class="bud-need"><h4>We will need</h4><ul><li>1 x motion camera</li><li>2 x mics</li><li>1 x videographer</li><li>1 x social director</li><li>1 x social producer</li><li>4 shoot days (6hr days)</li></ul></div><div class="bud-t"><div><span>Pre-production</span><span>$4,400</span></div><div><span>Production</span><span>$15,620</span></div><div><span>Post-production</span><span>$13,360</span></div><div class="tot"><span>$33,380</span><small>+ GST, estimated</small></div></div></article>
+      <article class="bud bud-up rv"><div class="bud-k"><span class="bud-o">Option 2</span><span class="bud-tts">Creating 3–4 TTs per pair</span></div><h3>Ask the No. 1 Fan, <em>mixture of 4 concepts</em></h3><div class="bud-cs"><span class="on">Ask the No.1 Fan</span><span class="on">Fan Voiceover</span><span class="on">Auto-Tune Offcuts</span><span class="on">Offcuts</span><span class="on">Fan Cam</span><span class="">One Word Challenge</span></div><div class="bud-need"><h4>We will need</h4><ul><li>1 x motion camera</li><li>2 x mics</li><li>2 x body cams</li><li>Auto-tune mic</li><li>1 x videographer + assist</li><li>2 x social directors</li><li>1 x social producer</li><li>4 full shoot days (8hr days)</li></ul></div><div class="bud-t"><div><span>Pre-production</span><span>$7,200</span></div><div><span>Production</span><span>$29,500</span></div><div><span>Post-production</span><span>$31,200</span></div><div class="tot"><span>$67,900</span><small>+ GST, estimated</small></div></div></article>
+    </div>
+    <div class="scale rv"><div class="scale-h">Sliding cost scale</div><div class="scale-track"><span class="scale-fill"></span><i></i><i></i></div><div class="scale-l"><div><b>$33,380</b>Option 1 · 3 concepts · 1–2 TTs per pair</div><div class="mid">Scale up or down between the two by adding concepts and TTs per pair</div><div><b>$67,900</b>Option 2 · 4 concepts · 3–4 TTs per pair</div></div></div>
+    <p class="bud-foot rv">All figures are estimates and exclude GST. Travel days, flights and accommodation are not included.</p>
   </div>
 </section>
 
