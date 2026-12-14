@@ -504,6 +504,22 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
 .scale-l3 div:last-child{transform:translateX(-100%);text-align:right}
 .scale-l3 b{display:block;font-family:var(--font-display);font-weight:600;font-size:clamp(24px,2vw,32px);line-height:1}
 @media(max-width:900px){.bud-g3{grid-template-columns:1fr}.scale-l3{height:auto;display:grid;gap:10px}.scale-l3 div{position:static;transform:none!important;text-align:left!important}}
+.ib-tag{background:#ff4d4d!important;color:#fff!important}
+.ib-sub{margin-top:14px;font-size:15px;opacity:.8}
+.ib-g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(20px,3vh,32px);align-items:start}
+.ib-ph{border:2px solid rgba(255,255,255,.85);padding:16px 18px}
+.ib-ph h3{font-family:var(--font-display);font-weight:600;text-transform:uppercase;font-size:clamp(22px,1.8vw,28px);line-height:1;margin-bottom:10px;color:var(--yellow)}
+.ib-t{width:100%;border-collapse:collapse;font-size:13px;line-height:1.35}
+.ib-t th{text-align:left;font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;padding:0 0 6px;font-weight:800}
+.ib-t td{padding:7px 0;border-top:1px solid rgba(255,255,255,.18);vertical-align:top}
+.ib-t td small{display:block;opacity:.6;font-size:11px}
+.ib-t th:not(:first-child),.ib-t td:not(:first-child){text-align:right;padding-left:8px;white-space:nowrap}
+.ib-t tfoot td{border-top:2px solid rgba(255,255,255,.7);font-weight:800;padding-top:8px}
+.ib-tot{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:18px}
+.ib-tot span{font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.ib-tot b{font-family:var(--font-display);font-weight:600;font-size:clamp(36px,3vw,52px);line-height:1;color:var(--yellow)}
+.ib-tot small{font-size:12px;opacity:.7}
+@media(max-width:900px){.ib-g{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -861,6 +877,38 @@ button.eg{font:inherit;cursor:pointer;text-align:left}
     <p class="bud-foot rv">All figures are estimates and exclude GST. Travel days, flights and accommodation are not included.</p>
   </div>
 </section>
+
+<section id="internal-lean" class="internal dark">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag ib-tag">Internal · hide before presenting</span><span>Cost breakdown</span></div>
+    <h2 class="h rv"><span>Lean option:</span><span class="hl">cost breakdown.</span></h2>
+    <p class="ib-sub rv">Ask the No. 1 Fan on its own · 1 TT per pair</p>
+    <div class="ib-g"><div class="ib-ph rv"><h3>Pre-production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Concept refinement<small>Social director</small></td><td>3</td><td>$200</td><td>$600</td></tr><tr><td>Planning: question collation, community post plan, shot plan, PPM<small>Social director</small></td><td>8</td><td>$200</td><td>$1,600</td></tr></tbody><tfoot><tr><td colspan="3">Pre-production total</td><td>$2,200</td></tr></tfoot></table></div><div class="ib-ph rv"><h3>Production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Direction and producing, 4 x 4hr sessions<small>Social director (doubling as producer)</small></td><td>16</td><td>$200</td><td>$3,200</td></tr><tr><td>Videographer + kit (pro-rated from $6,500 / 24hrs)<small>Videographer</small></td><td>16</td><td>$270</td><td>$4,320</td></tr></tbody><tfoot><tr><td colspan="3">Production total</td><td>$7,520</td></tr></tfoot></table></div><div class="ib-ph rv"><h3>Post-production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Brief collation<small>Social director</small></td><td>4</td><td>$200</td><td>$800</td></tr><tr><td>Edit<small>Editor</small></td><td>24</td><td>$180</td><td>$4,320</td></tr><tr><td>Client changes<small>Social director</small></td><td>4</td><td>$200</td><td>$800</td></tr><tr><td>Amends edit<small>Editor</small></td><td>8</td><td>$180</td><td>$1,440</td></tr></tbody><tfoot><tr><td colspan="3">Post-production total</td><td>$7,360</td></tr></tfoot></table></div></div>
+    <div class="ib-tot rv"><span>Total</span><b>$17,080</b><small>+ GST, estimated · travel, flights and accommodation not included</small></div>
+  </div>
+</section>
+
+<section id="internal-opt1" class="internal dark">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag ib-tag">Internal · hide before presenting</span><span>Cost breakdown</span></div>
+    <h2 class="h rv"><span>Option 1:</span><span class="hl">cost breakdown.</span></h2>
+    <p class="ib-sub rv">Ask the No. 1 Fan + 3 concepts · 1–2 TTs per pair (costed at 1 per pair, 9 reels)</p>
+    <div class="ib-g"><div class="ib-ph rv"><h3>Pre-production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Concept refinement<small>Social director</small></td><td>6</td><td>$200</td><td>$1,200</td></tr><tr><td>Planning: scripting of key elements, shot plan, post-production considerations, PPM<small>Social director</small></td><td>16</td><td>$200</td><td>$3,200</td></tr></tbody><tfoot><tr><td colspan="3">Pre-production total</td><td>$4,400</td></tr></tfoot></table></div><div class="ib-ph rv"><h3>Production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Direction, 4 x 6hr days<small>1 x social director</small></td><td>24</td><td>$200</td><td>$4,800</td></tr><tr><td>Producing, 4 x 6hr days<small>Social producer</small></td><td>24</td><td>$180</td><td>$4,320</td></tr><tr><td>Social motion, 4 x 6hr days<small>Videographer + kit</small></td><td>—</td><td>flat</td><td>$6,500</td></tr></tbody><tfoot><tr><td colspan="3">Production total</td><td>$15,620</td></tr></tfoot></table></div><div class="ib-ph rv"><h3>Post-production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Brief collation (1.5 days)<small>Social director</small></td><td>12</td><td>$200</td><td>$2,400</td></tr><tr><td>Edit (5 days)<small>Editor</small></td><td>40</td><td>$180</td><td>$7,200</td></tr><tr><td>Client changes (1 day)<small>Social director</small></td><td>8</td><td>$200</td><td>$1,600</td></tr><tr><td>Amends edit (2 days)<small>Editor</small></td><td>16</td><td>$180</td><td>$2,880</td></tr></tbody><tfoot><tr><td colspan="3">Post-production total</td><td>$14,080</td></tr></tfoot></table></div></div>
+    <div class="ib-tot rv"><span>Total</span><b>$34,100</b><small>+ GST, estimated · travel, flights and accommodation not included</small></div>
+  </div>
+</section>
+
+<section id="internal-opt2" class="internal dark">
+  <div class="wrap">
+    <div class="label mono rv"><span class="tag ib-tag">Internal · hide before presenting</span><span>Cost breakdown</span></div>
+    <h2 class="h rv"><span>Option 2:</span><span class="hl">cost breakdown.</span></h2>
+    <p class="ib-sub rv">Ask the No. 1 Fan + 4 concepts · 3–4 TTs per pair (costed at 4 per pair, 36 reels)</p>
+    <div class="ib-g"><div class="ib-ph rv"><h3>Pre-production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Concept refinement<small>Social director</small></td><td>12</td><td>$200</td><td>$2,400</td></tr><tr><td>Planning: scripting, practice run of set-ups, shot plans, post-production considerations, PPM<small>Social director</small></td><td>24</td><td>$200</td><td>$4,800</td></tr></tbody><tfoot><tr><td colspan="3">Pre-production total</td><td>$7,200</td></tr></tfoot></table></div><div class="ib-ph rv"><h3>Production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Direction, 4 x 8hr days<small>2 x social directors (32hrs each)</small></td><td>64</td><td>$200</td><td>$12,800</td></tr><tr><td>Producing, 4 x 8hr days<small>Social producer</small></td><td>32</td><td>$180</td><td>$5,760</td></tr><tr><td>Social motion + assistant, 4 full days<small>Videographer + assist + kit</small></td><td>—</td><td>flat</td><td>$9,500</td></tr></tbody><tfoot><tr><td colspan="3">Production total</td><td>$28,060</td></tr></tfoot></table></div><div class="ib-ph rv"><h3>Post-production</h3><table class="ib-t"><thead><tr><th>Line</th><th>Hrs</th><th>Rate</th><th>Cost</th></tr></thead><tbody><tr><td>Brief collation (4 days)<small>Social director</small></td><td>32</td><td>$200</td><td>$6,400</td></tr><tr><td>Edit (10 days)<small>Editor</small></td><td>80</td><td>$180</td><td>$14,400</td></tr><tr><td>Client changes (2 days)<small>Social director</small></td><td>16</td><td>$200</td><td>$3,200</td></tr><tr><td>Amends edit (5 days)<small>Editor</small></td><td>40</td><td>$180</td><td>$7,200</td></tr></tbody><tfoot><tr><td colspan="3">Post-production total</td><td>$31,200</td></tr></tfoot></table></div></div>
+    <div class="ib-tot rv"><span>Total</span><b>$66,460</b><small>+ GST, estimated · travel, flights and accommodation not included</small></div>
+  </div>
+</section>
+
+<script>if(!/[?&]internal(=|&|$)/.test(location.search)){document.querySelectorAll('section.internal').forEach(function(e){e.remove();});}</script>
 
 <section id="thanks" class="dark thanks">
   <div class="wrap">
